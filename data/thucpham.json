@@ -1,0 +1,4945 @@
+{
+ "meta": {
+  "phien_ban": 1,
+  "cap_nhat": "30/11/2026",
+  "nguon_dinh_duong": "Bảng thành phần thực phẩm Việt Nam (Viện Dinh dưỡng) và USDA FoodData Central – số liệu tham khảo, HS đối chiếu và đánh dấu kiem_chung = true",
+  "nhom_chat": {
+   "dam": "Chất đạm",
+   "tb": "Tinh bột",
+   "vit": "Vitamin & chất xơ",
+   "ca": "Canxi",
+   "sat": "Sắt",
+   "beo": "Chất béo"
+  },
+  "bieu_tuong_nhom": {
+   "thit": "🍖",
+   "rau": "🥬",
+   "gao": "🍚",
+   "giavi": "🧂"
+  }
+ },
+ "thuc_pham": [
+  {
+   "id": "ca_hu",
+   "ten": "Cá hú tươi (Kho/Canh chua)",
+   "ten_ngan": "Cá hú tươi",
+   "nhom": "thit",
+   "gia": 75000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Catfish-Small.png",
+   "wiki": [
+    "en:Pangasius conchophilus",
+    "en:Pangasius"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 166,
+    "dam": 16.5,
+    "beo": 11,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 25,
+    "sat": 0.6,
+    "vitc": 0
+   },
+   "mua": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "mon_vung": {
+    "nam": [
+     "Cá hú kho tộ",
+     "Canh chua cá hú"
+    ],
+    "ag": [
+     "Cá hú kho tiêu"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_linh",
+   "ten": "Cá linh non mùa nước nổi",
+   "ten_ngan": "Cá linh non mùa nước nổi",
+   "nhom": "thit",
+   "gia": 100000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Henicorhynchus siamensis",
+    "en:Henicorhynchus"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 96,
+    "dam": 15.5,
+    "beo": 3.6,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 450,
+    "sat": 1.2,
+    "vitc": 0
+   },
+   "mua": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "mon_vung": {
+    "nam": [
+     "Canh chua cá linh bông điên điển"
+    ],
+    "ag": [
+     "Cá linh kho mía",
+     "Lẩu cá linh bông điên điển",
+     "Mắm cá linh"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_loc",
+   "ten": "Cá lóc đồng tươi",
+   "ten_ngan": "Cá lóc đồng tươi",
+   "nhom": "thit",
+   "gia": 85000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Channa striata"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": {
+    "kcal": 97,
+    "dam": 18.2,
+    "beo": 2.7,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 90,
+    "sat": 0.9,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Cá quả hấp xì dầu",
+     "Chả cá quả"
+    ],
+    "trung": [
+     "Cá tràu nấu canh rau sắn",
+     "Cá tràu kho tiêu"
+    ],
+    "nam": [
+     "Cá lóc kho tộ",
+     "Canh chua cá lóc"
+    ],
+    "ag": [
+     "Cá lóc nướng trui",
+     "Lẩu mắm cá lóc"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_ro",
+   "ten": "Cá rô đồng",
+   "ten_ngan": "Cá rô đồng",
+   "nhom": "thit",
+   "gia": 70000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Anabas testudineus"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 126,
+    "dam": 19.1,
+    "beo": 5.5,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 90,
+    "sat": 1.5,
+    "vitc": 0
+   },
+   "mua": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "mon_vung": {
+    "bac": [
+     "Cá rô rán giòn",
+     "Canh cá rô rau cải"
+    ],
+    "trung": [
+     "Cá rô kho rau răm"
+    ],
+    "nam": [
+     "Cá rô đồng kho tộ",
+     "Canh chua cá rô"
+    ],
+    "ag": [
+     "Cá rô nướng lá chuối"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_keo",
+   "ten": "Cá kèo (Kho tộ/Lẩu)",
+   "ten_ngan": "Cá kèo",
+   "nhom": "thit",
+   "gia": 160000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Pseudapocryptes elongatus",
+    "vi:Cá kèo"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": {
+    "kcal": 105,
+    "dam": 17,
+    "beo": 4,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 100,
+    "sat": 1.0,
+    "vitc": 0
+   },
+   "mua": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "mon_vung": {
+    "nam": [
+     "Cá kèo kho rau răm",
+     "Lẩu cá kèo lá giang"
+    ],
+    "ag": [
+     "Cá kèo nướng muối ớt"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_dh",
+   "ten": "Cá điêu hồng / Rô phi",
+   "ten_ngan": "Cá điêu hồng / Rô phi",
+   "nhom": "thit",
+   "gia": 60000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Nile tilapia",
+    "en:Tilapia"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": {
+    "kcal": 100,
+    "dam": 19.7,
+    "beo": 2.3,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 15,
+    "sat": 0.6,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Cá rô phi rán sốt cà chua"
+    ],
+    "trung": [
+     "Cá điêu hồng hấp gừng"
+    ],
+    "nam": [
+     "Cá điêu hồng chiên xù cuốn bánh tráng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_nuc",
+   "ten": "Cá nục / Cá bạc má",
+   "ten_ngan": "Cá nục / Cá bạc má",
+   "nhom": "thit",
+   "gia": 70000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Mackerel-Small.png",
+   "wiki": [
+    "en:Decapterus maruadsi",
+    "en:Decapterus"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 111,
+    "dam": 20.2,
+    "beo": 3.3,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 40,
+    "sat": 1.3,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "trung": [
+     "Cá nục kho cà chua",
+     "Cá nục hấp cuốn bánh tráng"
+    ],
+    "nam": [
+     "Cá nục chiên chấm nước mắm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_ngu",
+   "ten": "Cá ngừ tươi (Kho/Rim)",
+   "ten_ngan": "Cá ngừ tươi",
+   "nhom": "thit",
+   "gia": 110000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Tuna-Small.png",
+   "wiki": [
+    "en:Skipjack tuna"
+   ],
+   "nhom_chat": [
+    "dam",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 87,
+    "dam": 21,
+    "beo": 0.3,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 14,
+    "sat": 1.3,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "trung": [
+     "Cá ngừ kho thơm",
+     "Gỏi cá ngừ Phú Yên"
+    ],
+    "nam": [
+     "Cá ngừ kho tiêu"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "kho_ca",
+   "ten": "Khô cá sặc / Khô cá lóc",
+   "ten_ngan": "Khô cá sặc / Khô cá lóc",
+   "nhom": "thit",
+   "gia": 250000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Dried fish"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 208,
+    "dam": 43,
+    "beo": 3.5,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 250,
+    "sat": 3.0,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "ech_dong",
+   "ten": "Ếch đồng (Xào lăn/Kho)",
+   "ten_ngan": "Ếch đồng",
+   "nhom": "thit",
+   "gia": 110000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Frog%20Legs-Small.png",
+   "wiki": [
+    "en:Hoplobatrachus rugulosus"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": {
+    "kcal": 90,
+    "dam": 20,
+    "beo": 1.1,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 35,
+    "sat": 1.5,
+    "vitc": 0
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mon_vung": {
+    "bac": [
+     "Ếch om chuối đậu"
+    ],
+    "nam": [
+     "Ếch xào lăn",
+     "Ếch chiên bơ tỏi"
+    ],
+    "ag": [
+     "Ếch nướng lá lốt"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "luon_dong",
+   "ten": "Lươn đồng tươi",
+   "ten_ngan": "Lươn đồng tươi",
+   "nhom": "thit",
+   "gia": 200000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Eel-Small.png",
+   "wiki": [
+    "en:Monopterus albus"
+   ],
+   "nhom_chat": [
+    "dam",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 94,
+    "dam": 20,
+    "beo": 1.5,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 35,
+    "sat": 1.0,
+    "vitc": 0
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mon_vung": {
+    "bac": [
+     "Miến lươn Hà Nội"
+    ],
+    "trung": [
+     "Cháo lươn Nghệ An",
+     "Súp lươn"
+    ],
+    "nam": [
+     "Lươn xào sả ớt"
+    ],
+    "ag": [
+     "Lươn um chuối"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ba_roi",
+   "ten": "Thịt ba rọi heo",
+   "ten_ngan": "Thịt ba rọi heo",
+   "nhom": "thit",
+   "gia": 155000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Pork-Small.png",
+   "wiki": [
+    "en:Pork belly"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 260,
+    "dam": 16.5,
+    "beo": 21.5,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 9,
+    "sat": 1.5,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Thịt luộc chấm mắm tôm",
+     "Thịt rang cháy cạnh"
+    ],
+    "trung": [
+     "Thịt heo luộc cuốn bánh tráng"
+    ],
+    "nam": [
+     "Thịt kho trứng nước dừa",
+     "Thịt luộc mắm nêm"
+    ],
+    "ag": [
+     "Bánh xèo An Giang"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "thit_dui",
+   "ten": "Thịt đùi heo nạc",
+   "ten_ngan": "Thịt đùi heo nạc",
+   "nhom": "thit",
+   "gia": 120000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Pork loin",
+    "en:Pork"
+   ],
+   "nhom_chat": [
+    "dam",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 139,
+    "dam": 19,
+    "beo": 7,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 7,
+    "sat": 0.9,
+    "vitc": 1
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Giò lụa",
+     "Thịt kho tàu"
+    ],
+    "trung": [
+     "Thịt rim nước mắm"
+    ],
+    "nam": [
+     "Thịt luộc cà pháo"
+    ],
+    "ag": [
+     "Gỏi bông súng tôm thịt"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "suon_non",
+   "ten": "Sườn non heo",
+   "ten_ngan": "Sườn non heo",
+   "nhom": "thit",
+   "gia": 190000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Spare ribs"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 187,
+    "dam": 17.9,
+    "beo": 12.8,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 12,
+    "sat": 1.0,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Sườn xào chua ngọt"
+    ],
+    "trung": [
+     "Canh sườn non nấu khoai"
+    ],
+    "nam": [
+     "Sườn nướng sả (cơm tấm)"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "thit_xay",
+   "ten": "Thịt heo xay",
+   "ten_ngan": "Thịt heo xay",
+   "nhom": "thit",
+   "gia": 125000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Minced%20Pork-Small.png",
+   "wiki": [
+    "en:Ground meat"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 213,
+    "dam": 18,
+    "beo": 15.8,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 10,
+    "sat": 1.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Đậu phụ nhồi thịt sốt cà"
+    ],
+    "trung": [
+     "Chả trứng"
+    ],
+    "nam": [
+     "Canh khổ qua nhồi thịt",
+     "Trứng hấp thịt bằm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "thit_bo",
+   "ten": "Thịt bò thăn",
+   "ten_ngan": "Thịt bò thăn",
+   "nhom": "thit",
+   "gia": 280000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Beef-Small.png",
+   "wiki": [
+    "en:Beef tenderloin",
+    "en:Beef"
+   ],
+   "nhom_chat": [
+    "dam",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 118,
+    "dam": 21,
+    "beo": 3.8,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 12,
+    "sat": 3.1,
+    "vitc": 1
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Phở bò Hà Nội",
+     "Bò xào cần tỏi"
+    ],
+    "trung": [
+     "Bún bò Huế"
+    ],
+    "nam": [
+     "Bò lá lốt",
+     "Bò kho bánh mì"
+    ],
+    "ag": [
+     "Bò bảy món Núi Sam",
+     "Bò nướng lá trâm Tri Tôn"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ga_ta",
+   "ten": "Gà ta nguyên con",
+   "ten_ngan": "Gà ta nguyên con",
+   "nhom": "thit",
+   "gia": 140000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Chicken-Small.png",
+   "wiki": [
+    "en:Chicken as food"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": {
+    "kcal": 199,
+    "dam": 20.3,
+    "beo": 13.1,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 12,
+    "sat": 1.5,
+    "vitc": 4
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Gà luộc lá chanh",
+     "Phở gà"
+    ],
+    "trung": [
+     "Cơm gà Tam Kỳ",
+     "Gà xé phay"
+    ],
+    "nam": [
+     "Gà kho gừng",
+     "Cà ri gà"
+    ],
+    "ag": [
+     "Gà nướng lu",
+     "Gà hấp lá chúc"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "uc_ga",
+   "ten": "Ức gà / Đùi gà góc tư",
+   "ten_ngan": "Ức gà / Đùi gà góc tư",
+   "nhom": "thit",
+   "gia": 75000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Chicken leg",
+    "en:Chicken as food"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": {
+    "kcal": 120,
+    "dam": 22.5,
+    "beo": 2.6,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 10,
+    "sat": 0.7,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Gà xé phay trộn rau răm"
+    ],
+    "trung": [
+     "Cháo gà"
+    ],
+    "nam": [
+     "Gỏi gà bắp cải"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "vit",
+   "ten": "Vịt làm sẵn",
+   "ten_ngan": "Vịt làm sẵn",
+   "nhom": "thit",
+   "gia": 85000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Duck-Small.png",
+   "wiki": [
+    "en:Duck as food"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 267,
+    "dam": 17.8,
+    "beo": 21.8,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 10,
+    "sat": 1.8,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Vịt om sấu",
+     "Vịt luộc chấm mắm gừng"
+    ],
+    "trung": [
+     "Vịt nấu chao"
+    ],
+    "nam": [
+     "Vịt nấu chao",
+     "Gỏi vịt"
+    ],
+    "ag": [
+     "Lẩu vịt nấu chao"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "tom_su",
+   "ten": "Tôm/Tép đồng tươi",
+   "ten_ngan": "Tôm/Tép đồng tươi",
+   "nhom": "thit",
+   "gia": 180000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Prawns-Small.png",
+   "wiki": [
+    "en:Macrobrachium rosenbergii"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 90,
+    "dam": 18.4,
+    "beo": 1.8,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 1120,
+    "sat": 2.2,
+    "vitc": 0
+   },
+   "mua": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "mon_vung": {
+    "bac": [
+     "Tôm rang thịt ba chỉ",
+     "Canh cua rau đay"
+    ],
+    "trung": [
+     "Tôm rim mặn ngọt"
+    ],
+    "nam": [
+     "Tép rang khế",
+     "Canh bí đỏ nấu tôm"
+    ],
+    "ag": [
+     "Tép đồng rang lá chúc",
+     "Bánh xèo tép"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "muc",
+   "ten": "Mực ống tươi",
+   "ten_ngan": "Mực ống tươi",
+   "nhom": "thit",
+   "gia": 250000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Squid-Small.png",
+   "wiki": [
+    "en:Squid as food",
+    "en:Squid"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": {
+    "kcal": 73,
+    "dam": 16.3,
+    "beo": 0.9,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 14,
+    "sat": 0.6,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Chả mực Hạ Long"
+    ],
+    "trung": [
+     "Mực một nắng nướng",
+     "Mực xào sa tế"
+    ],
+    "nam": [
+     "Mực xào hành tây",
+     "Mực nhồi thịt"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "cua_dong",
+   "ten": "Cua đồng xay sẵn",
+   "ten_ngan": "Cua đồng xay sẵn",
+   "nhom": "thit",
+   "gia": 130000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Crab-Small.png",
+   "wiki": [
+    "en:Somanniathelphusa",
+    "en:Freshwater crab"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 87,
+    "dam": 12.3,
+    "beo": 3.3,
+    "bot": 2,
+    "xo": 0,
+    "canxi": 5040,
+    "sat": 4.7,
+    "vitc": 0
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "mon_vung": {
+    "bac": [
+     "Bún riêu cua",
+     "Canh cua rau đay mồng tơi"
+    ],
+    "trung": [
+     "Canh cua rau lang"
+    ],
+    "nam": [
+     "Canh cua mồng tơi mướp"
+    ],
+    "ag": [
+     "Lẩu cua đồng",
+     "Bánh canh cua đồng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ngheu",
+   "ten": "Nghêu / Hến / Ốc",
+   "ten_ngan": "Nghêu / Hến / Ốc",
+   "nhom": "thit",
+   "gia": 40000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Clams-Small.png",
+   "wiki": [
+    "en:Corbicula fluminea",
+    "en:Clam"
+   ],
+   "nhom_chat": [
+    "dam",
+    "sat",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 63,
+    "dam": 11,
+    "beo": 0.6,
+    "bot": 3.6,
+    "xo": 0,
+    "canxi": 118,
+    "sat": 8,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Canh ngao chua",
+     "Ngao hấp sả"
+    ],
+    "trung": [
+     "Cháo hến",
+     "Cơm hến Huế"
+    ],
+    "nam": [
+     "Nghêu hấp sả",
+     "Canh nghêu"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "trung_ga",
+   "ten": "Trứng gà / Trứng vịt",
+   "ten_ngan": "Trứng gà / Trứng vịt",
+   "nhom": "thit",
+   "gia": 35000,
+   "don_vi": "chục",
+   "anh": "https://www.themealdb.com/images/ingredients/Eggs-Small.png",
+   "wiki": [
+    "en:Egg as food"
+   ],
+   "nhom_chat": [
+    "dam",
+    "sat",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 166,
+    "dam": 14.8,
+    "beo": 11.6,
+    "bot": 0.5,
+    "xo": 0,
+    "canxi": 55,
+    "sat": 2.7,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Trứng rán",
+     "Trứng đúc thịt"
+    ],
+    "trung": [
+     "Trứng chiên hành"
+    ],
+    "nam": [
+     "Thịt kho trứng",
+     "Trứng hấp thịt bằm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "dau_hu",
+   "ten": "Đậu hũ (Đậu phụ)",
+   "ten_ngan": "Đậu hũ",
+   "nhom": "thit",
+   "gia": 12000,
+   "don_vi": "hộp",
+   "anh": "https://www.themealdb.com/images/ingredients/Tofu-Small.png",
+   "wiki": [
+    "en:Tofu"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 95,
+    "dam": 10.9,
+    "beo": 5.4,
+    "bot": 0.7,
+    "xo": 0.4,
+    "canxi": 24,
+    "sat": 2.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Đậu rán chấm mắm tôm",
+     "Bún đậu mắm tôm"
+    ],
+    "trung": [
+     "Đậu hũ sốt cà chua"
+    ],
+    "nam": [
+     "Đậu hũ kho tương",
+     "Đậu hũ nhồi thịt"
+    ],
+    "ag": [
+     "Đậu hũ kho nấm rơm (món chay)"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "sua_tuoi",
+   "ten": "Sữa tươi không đường",
+   "ten_ngan": "Sữa tươi không đường",
+   "nhom": "thit",
+   "gia": 36000,
+   "don_vi": "hộp 1L",
+   "anh": "",
+   "wiki": [
+    "en:Milk"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 61,
+    "dam": 3.2,
+    "beo": 3.3,
+    "bot": 4.8,
+    "xo": 0,
+    "canxi": 120,
+    "sat": 0.1,
+    "vitc": 1
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "sua_chua",
+   "ten": "Sữa chua (lốc 4 hũ)",
+   "ten_ngan": "Sữa chua",
+   "nhom": "thit",
+   "gia": 26000,
+   "don_vi": "lốc",
+   "anh": "",
+   "wiki": [
+    "en:Yogurt"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 88,
+    "dam": 3.5,
+    "beo": 3.3,
+    "bot": 11,
+    "xo": 0,
+    "canxi": 120,
+    "sat": 0.1,
+    "vitc": 1
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "sua_dau",
+   "ten": "Sữa đậu nành",
+   "ten_ngan": "Sữa đậu nành",
+   "nhom": "thit",
+   "gia": 25000,
+   "don_vi": "lít",
+   "anh": "",
+   "wiki": [
+    "en:Soy milk"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 28,
+    "dam": 3.1,
+    "beo": 1.6,
+    "bot": 0.4,
+    "xo": 0,
+    "canxi": 18,
+    "sat": 1.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bap_cai",
+   "ten": "Bắp cải trắng",
+   "ten_ngan": "Bắp cải trắng",
+   "nhom": "rau",
+   "gia": 20000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Cabbage-Small.png",
+   "wiki": [
+    "en:Cabbage"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 29,
+    "dam": 1.8,
+    "beo": 0.1,
+    "bot": 5.3,
+    "xo": 1.6,
+    "canxi": 48,
+    "sat": 1.1,
+    "vitc": 30
+   },
+   "mua": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "mon_vung": {
+    "bac": [
+     "Bắp cải luộc chấm trứng",
+     "Nộm bắp cải"
+    ],
+    "trung": [
+     "Bắp cải xào tỏi"
+    ],
+    "nam": [
+     "Bắp cải cuốn thịt",
+     "Gỏi bắp cải gà"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "bong_cai",
+   "ten": "Bông cải xanh (Súp lơ)",
+   "ten_ngan": "Bông cải xanh",
+   "nhom": "rau",
+   "gia": 50000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Broccoli-Small.png",
+   "wiki": [
+    "en:Broccoli"
+   ],
+   "nhom_chat": [
+    "vit",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 26,
+    "dam": 3,
+    "beo": 0,
+    "bot": 3.5,
+    "xo": 1.1,
+    "canxi": 26,
+    "sat": 1.4,
+    "vitc": 70
+   },
+   "mua": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "mon_vung": {
+    "bac": [
+     "Súp lơ xào thịt bò"
+    ],
+    "nam": [
+     "Bông cải luộc",
+     "Bông cải xào tôm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "gia_do",
+   "ten": "Giá đỗ tươi",
+   "ten_ngan": "Giá đỗ tươi",
+   "nhom": "rau",
+   "gia": 18000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Bean%20Sprouts-Small.png",
+   "wiki": [
+    "en:Bean sprout"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 44,
+    "dam": 5.5,
+    "beo": 0.4,
+    "bot": 5.3,
+    "xo": 1.8,
+    "canxi": 38,
+    "sat": 1.4,
+    "vitc": 10
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Giá xào"
+    ],
+    "nam": [
+     "Dưa giá",
+     "Giá trụng ăn kèm bánh xèo"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "dau_bap",
+   "ten": "Đậu bắp xanh (Chấm kho)",
+   "ten_ngan": "Đậu bắp xanh",
+   "nhom": "rau",
+   "gia": 28000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Okra-Small.png",
+   "wiki": [
+    "en:Okra"
+   ],
+   "nhom_chat": [
+    "vit",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 33,
+    "dam": 1.9,
+    "beo": 0.2,
+    "bot": 7.5,
+    "xo": 3.2,
+    "canxi": 82,
+    "sat": 0.6,
+    "vitc": 23
+   },
+   "mua": [],
+   "mon_vung": {
+    "nam": [
+     "Đậu bắp luộc chấm kho quẹt"
+    ],
+    "trung": [
+     "Đậu bắp xào tỏi"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "dau_que",
+   "ten": "Đậu que / Đậu đũa",
+   "ten_ngan": "Đậu que / Đậu đũa",
+   "nhom": "rau",
+   "gia": 30000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Green%20Beans-Small.png",
+   "wiki": [
+    "en:Yardlong bean"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 31,
+    "dam": 1.8,
+    "beo": 0.2,
+    "bot": 7,
+    "xo": 2.7,
+    "canxi": 37,
+    "sat": 1.0,
+    "vitc": 12
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Đậu cô ve xào thịt bò"
+    ],
+    "nam": [
+     "Đậu que xào tỏi"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "khom",
+   "ten": "Khóm (Thơm/Dứa)",
+   "ten_ngan": "Khóm",
+   "nhom": "rau",
+   "gia": 22000,
+   "don_vi": "trái",
+   "anh": "https://www.themealdb.com/images/ingredients/Pineapple-Small.png",
+   "wiki": [
+    "en:Pineapple"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 29,
+    "dam": 0.8,
+    "beo": 0,
+    "bot": 6.5,
+    "xo": 0.8,
+    "canxi": 16,
+    "sat": 0.5,
+    "vitc": 40
+   },
+   "mua": [],
+   "mon_vung": {
+    "trung": [
+     "Cá ngừ kho thơm"
+    ],
+    "nam": [
+     "Canh chua cá lóc nấu thơm",
+     "Lẩu mắm"
+    ],
+    "ag": [
+     "Thơm xào lòng gà"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "nam_rom",
+   "ten": "Nấm rơm đồng quê",
+   "ten_ngan": "Nấm rơm đồng quê",
+   "nhom": "rau",
+   "gia": 90000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Mushrooms-Small.png",
+   "wiki": [
+    "en:Volvariella volvacea"
+   ],
+   "nhom_chat": [
+    "vit",
+    "dam"
+   ],
+   "dd": {
+    "kcal": 31,
+    "dam": 3.6,
+    "beo": 0.3,
+    "bot": 3.4,
+    "xo": 1.0,
+    "canxi": 28,
+    "sat": 1.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Canh nấm thịt băm"
+    ],
+    "nam": [
+     "Nấm rơm kho tiêu",
+     "Lẩu nấm"
+    ],
+    "ag": [
+     "Nấm rơm xào bông hẹ"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "rau_thom",
+   "ten": "Rau thơm (Ngò om, Quế, Răm)",
+   "ten_ngan": "Rau thơm",
+   "nhom": "rau",
+   "gia": 50000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Coriander-Small.png",
+   "wiki": [
+    "en:Persicaria odorata"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 30,
+    "dam": 3,
+    "beo": 0.5,
+    "bot": 4,
+    "xo": 3,
+    "canxi": 170,
+    "sat": 3,
+    "vitc": 40
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "rau_muong",
+   "ten": "Rau muống đồng",
+   "ten_ngan": "Rau muống đồng",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Spinach-Small.png",
+   "wiki": [
+    "en:Ipomoea aquatica"
+   ],
+   "nhom_chat": [
+    "vit",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 25,
+    "dam": 3.2,
+    "beo": 0,
+    "bot": 2.5,
+    "xo": 1.0,
+    "canxi": 100,
+    "sat": 1.4,
+    "vitc": 23
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Rau muống luộc chấm tương",
+     "Rau muống xào tỏi"
+    ],
+    "trung": [
+     "Rau muống chấm mắm ruốc"
+    ],
+    "nam": [
+     "Gỏi rau muống",
+     "Rau muống xào chao"
+    ],
+    "ag": [
+     "Rau muống đồng luộc chấm mắm cá linh"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "rau_den",
+   "ten": "Rau dền / Rau ngót",
+   "ten_ngan": "Rau dền / Rau ngót",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Amaranthus tricolor",
+    "en:Sauropus androgynus"
+   ],
+   "nhom_chat": [
+    "vit",
+    "sat",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 35,
+    "dam": 4,
+    "beo": 0.2,
+    "bot": 4,
+    "xo": 1.5,
+    "canxi": 200,
+    "sat": 3,
+    "vitc": 90
+   },
+   "mua": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "mon_vung": {
+    "bac": [
+     "Canh rau ngót thịt băm"
+    ],
+    "trung": [
+     "Canh rau dền tôm khô"
+    ],
+    "nam": [
+     "Canh rau dền nấu tôm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "cai_ngot",
+   "ten": "Cải ngọt / Cải xanh",
+   "ten_ngan": "Cải ngọt / Cải xanh",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Choy sum"
+   ],
+   "nhom_chat": [
+    "vit",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 15,
+    "dam": 1.7,
+    "beo": 0,
+    "bot": 2.1,
+    "xo": 1.8,
+    "canxi": 89,
+    "sat": 1.9,
+    "vitc": 51
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Canh cải nấu gừng"
+    ],
+    "nam": [
+     "Cải ngọt xào tỏi",
+     "Canh cải thịt bằm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "mong_toi",
+   "ten": "Rau mồng tơi / Rau đay",
+   "ten_ngan": "Rau mồng tơi / Rau đay",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Basella alba"
+   ],
+   "nhom_chat": [
+    "vit",
+    "ca",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 14,
+    "dam": 2,
+    "beo": 0,
+    "bot": 1.4,
+    "xo": 2.5,
+    "canxi": 176,
+    "sat": 1.6,
+    "vitc": 72
+   },
+   "mua": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "mon_vung": {
+    "bac": [
+     "Canh cua rau đay mồng tơi"
+    ],
+    "nam": [
+     "Canh mồng tơi mướp nấu tôm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "xa_lach",
+   "ten": "Xà lách / Rau sống",
+   "ten_ngan": "Xà lách / Rau sống",
+   "nhom": "rau",
+   "gia": 40000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Lettuce-Small.png",
+   "wiki": [
+    "en:Lettuce"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 15,
+    "dam": 1.5,
+    "beo": 0.2,
+    "bot": 2.2,
+    "xo": 0.8,
+    "canxi": 77,
+    "sat": 0.9,
+    "vitc": 15
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_chua",
+   "ten": "Cà chua chín đỏ",
+   "ten_ngan": "Cà chua chín đỏ",
+   "nhom": "rau",
+   "gia": 30000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Tomatoes-Small.png",
+   "wiki": [
+    "en:Tomato"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 20,
+    "dam": 0.6,
+    "beo": 0,
+    "bot": 4.2,
+    "xo": 0.8,
+    "canxi": 12,
+    "sat": 1.4,
+    "vitc": 40
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Canh trứng cà chua"
+    ],
+    "trung": [
+     "Cá nục kho cà"
+    ],
+    "nam": [
+     "Đậu hũ sốt cà",
+     "Canh chua"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_tim",
+   "ten": "Cà tím",
+   "ten_ngan": "Cà tím",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Aubergine-Small.png",
+   "wiki": [
+    "en:Eggplant"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 22,
+    "dam": 1,
+    "beo": 0,
+    "bot": 4.5,
+    "xo": 1.5,
+    "canxi": 15,
+    "sat": 0.4,
+    "vitc": 3
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Cà tím om đậu"
+    ],
+    "trung": [
+     "Cà tím nướng mỡ hành"
+    ],
+    "nam": [
+     "Cà tím nướng mỡ hành",
+     "Cà tím xào thịt bằm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_rot",
+   "ten": "Cà rốt tươi",
+   "ten_ngan": "Cà rốt tươi",
+   "nhom": "rau",
+   "gia": 22000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Carrots-Small.png",
+   "wiki": [
+    "en:Carrot"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 39,
+    "dam": 1.5,
+    "beo": 0,
+    "bot": 8,
+    "xo": 1.2,
+    "canxi": 43,
+    "sat": 0.8,
+    "vitc": 8
+   },
+   "mua": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bi_do",
+   "ten": "Bí đỏ hồ lô / Bầu / Mướp",
+   "ten_ngan": "Bí đỏ hồ lô / Bầu / Mướp",
+   "nhom": "rau",
+   "gia": 22000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Pumpkin-Small.png",
+   "wiki": [
+    "en:Pumpkin"
+   ],
+   "nhom_chat": [
+    "vit",
+    "tb"
+   ],
+   "dd": {
+    "kcal": 27,
+    "dam": 0.3,
+    "beo": 0,
+    "bot": 6.1,
+    "xo": 0.7,
+    "canxi": 24,
+    "sat": 0.5,
+    "vitc": 8
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Canh bí đỏ"
+    ],
+    "nam": [
+     "Canh bí đỏ nấu tôm",
+     "Chè bí đỏ"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "dua_leo",
+   "ten": "Dưa leo (Dưa chuột)",
+   "ten_ngan": "Dưa leo",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Cucumber-Small.png",
+   "wiki": [
+    "en:Cucumber"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 15,
+    "dam": 0.8,
+    "beo": 0,
+    "bot": 3,
+    "xo": 0.7,
+    "canxi": 23,
+    "sat": 1,
+    "vitc": 5
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "hanh_la",
+   "ten": "Hành lá & Ngò rí",
+   "ten_ngan": "Hành lá & Ngò rí",
+   "nhom": "rau",
+   "gia": 50000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Spring%20Onions-Small.png",
+   "wiki": [
+    "en:Scallion"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 22,
+    "dam": 1.3,
+    "beo": 0,
+    "bot": 4.3,
+    "xo": 0.9,
+    "canxi": 80,
+    "sat": 0.8,
+    "vitc": 60
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "hanh_tay",
+   "ten": "Hành tây",
+   "ten_ngan": "Hành tây",
+   "nhom": "rau",
+   "gia": 30000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Onions-Small.png",
+   "wiki": [
+    "en:Onion"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 41,
+    "dam": 1.8,
+    "beo": 0,
+    "bot": 8.3,
+    "xo": 0.7,
+    "canxi": 38,
+    "sat": 0.8,
+    "vitc": 10
+   },
+   "mua": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bong_dien",
+   "ten": "Bông điên điển (Nấu canh)",
+   "ten_ngan": "Bông điên điển",
+   "nhom": "rau",
+   "gia": 60000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Sesbania sesban"
+   ],
+   "nhom_chat": [
+    "vit",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 27,
+    "dam": 1.3,
+    "beo": 0.3,
+    "bot": 4.6,
+    "xo": 1.5,
+    "canxi": 20,
+    "sat": 0.8,
+    "vitc": 73
+   },
+   "mua": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "mon_vung": {
+    "ag": [
+     "Canh chua bông điên điển",
+     "Bông điên điển xào trứng",
+     "Lẩu mắm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "rau_dang",
+   "ten": "Rau đắng đất",
+   "ten_ngan": "Rau đắng đất",
+   "nhom": "rau",
+   "gia": 40000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Glinus oppositifolius"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 20,
+    "dam": 2.5,
+    "beo": 0.2,
+    "bot": 2.3,
+    "xo": 1.8,
+    "canxi": 40,
+    "sat": 1.0,
+    "vitc": 20
+   },
+   "mua": [],
+   "mon_vung": {
+    "nam": [
+     "Canh rau đắng nấu tôm"
+    ],
+    "ag": [
+     "Rau đắng đất luộc chấm cá kho"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "bong_sung",
+   "ten": "Bông súng",
+   "ten_ngan": "Bông súng",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Nymphaea pubescens",
+    "en:Nymphaea"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 15,
+    "dam": 0.9,
+    "beo": 0.1,
+    "bot": 3,
+    "xo": 1.5,
+    "canxi": 30,
+    "sat": 0.7,
+    "vitc": 5
+   },
+   "mua": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "mon_vung": {
+    "nam": [
+     "Gỏi bông súng tôm thịt"
+    ],
+    "ag": [
+     "Bông súng chấm kho quẹt",
+     "Lẩu mắm bông súng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "bac_ha",
+   "ten": "Bạc hà (Dọc mùng)",
+   "ten_ngan": "Bạc hà",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Colocasia gigantea"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 14,
+    "dam": 0.5,
+    "beo": 0.2,
+    "bot": 2.6,
+    "xo": 0.8,
+    "canxi": 25,
+    "sat": 0.3,
+    "vitc": 10
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "chuoi",
+   "ten": "Chuối sứ / Chuối già",
+   "ten_ngan": "Chuối sứ / Chuối già",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "nải",
+   "anh": "https://www.themealdb.com/images/ingredients/Banana-Small.png",
+   "wiki": [
+    "en:Banana"
+   ],
+   "nhom_chat": [
+    "vit",
+    "tb"
+   ],
+   "dd": {
+    "kcal": 89,
+    "dam": 1.1,
+    "beo": 0.3,
+    "bot": 22.8,
+    "xo": 2.6,
+    "canxi": 5,
+    "sat": 0.3,
+    "vitc": 9
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Chuối tráng miệng"
+    ],
+    "nam": [
+     "Chè chuối",
+     "Chuối nướng"
+    ],
+    "ag": [
+     "Chuối sứ chưng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "cam",
+   "ten": "Cam sành",
+   "ten_ngan": "Cam sành",
+   "nhom": "rau",
+   "gia": 35000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Orange-Small.png",
+   "wiki": [
+    "en:Citrus nobilis",
+    "en:Orange (fruit)"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 38,
+    "dam": 0.9,
+    "beo": 0,
+    "bot": 8.4,
+    "xo": 1.4,
+    "canxi": 34,
+    "sat": 0.4,
+    "vitc": 40
+   },
+   "mua": [
+    9,
+    10,
+    11,
+    12,
+    1
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "xoai",
+   "ten": "Xoài cát / Xoài keo",
+   "ten_ngan": "Xoài cát / Xoài keo",
+   "nhom": "rau",
+   "gia": 40000,
+   "don_vi": "kg",
+   "anh": "https://img.icons8.com/color/144/mango.png",
+   "wiki": [
+    "en:Mango"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 69,
+    "dam": 0.6,
+    "beo": 0.3,
+    "bot": 15.9,
+    "xo": 1.6,
+    "canxi": 10,
+    "sat": 0.4,
+    "vitc": 30
+   },
+   "mua": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "mon_vung": {
+    "nam": [
+     "Gỏi xoài khô cá",
+     "Sinh tố xoài"
+    ],
+    "ag": [
+     "Xoài chấm muối ớt"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "oi",
+   "ten": "Ổi",
+   "ten_ngan": "Ổi",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "https://img.icons8.com/color/144/guava.png",
+   "wiki": [
+    "en:Guava"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 51,
+    "dam": 0.9,
+    "beo": 0.3,
+    "bot": 10.6,
+    "xo": 5.5,
+    "canxi": 13,
+    "sat": 0.4,
+    "vitc": 183
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "du_du",
+   "ten": "Đu đủ chín",
+   "ten_ngan": "Đu đủ chín",
+   "nhom": "rau",
+   "gia": 22000,
+   "don_vi": "kg",
+   "anh": "https://img.icons8.com/color/144/papaya.png",
+   "wiki": [
+    "en:Papaya"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 35,
+    "dam": 1,
+    "beo": 0,
+    "bot": 7.7,
+    "xo": 0.6,
+    "canxi": 40,
+    "sat": 2.6,
+    "vitc": 54
+   },
+   "mua": [],
+   "mon_vung": {
+    "nam": [
+     "Gỏi đu đủ",
+     "Đu đủ tráng miệng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "dua_hau",
+   "ten": "Dưa hấu",
+   "ten_ngan": "Dưa hấu",
+   "nhom": "rau",
+   "gia": 15000,
+   "don_vi": "kg",
+   "anh": "https://img.icons8.com/color/144/watermelon.png",
+   "wiki": [
+    "en:Watermelon"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 16,
+    "dam": 1.2,
+    "beo": 0.2,
+    "bot": 2.3,
+    "xo": 0.5,
+    "canxi": 8,
+    "sat": 1,
+    "vitc": 7
+   },
+   "mua": [
+    12,
+    1,
+    2
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_basa",
+   "ten": "Cá basa / Cá tra phi lê",
+   "ten_ngan": "Cá basa / Cá tra phi lê",
+   "nhom": "thit",
+   "gia": 75000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Pangasius bocourti",
+    "en:Basa (fish)"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 120,
+    "dam": 17,
+    "beo": 5.5,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 15,
+    "sat": 0.4,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "nam": [
+     "Cá basa kho tộ",
+     "Lẩu cá basa"
+    ],
+    "ag": [
+     "Cá tra kho tiêu",
+     "Cá tra phi lê chiên xù"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_thu",
+   "ten": "Cá thu cắt khúc",
+   "ten_ngan": "Cá thu cắt khúc",
+   "nhom": "thit",
+   "gia": 220000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Scomberomorus commerson",
+    "en:King mackerel"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 166,
+    "dam": 18.2,
+    "beo": 10.3,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 30,
+    "sat": 1.5,
+    "vitc": 0
+   },
+   "mua": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "mon_vung": {
+    "bac": [
+     "Cá thu sốt cà chua"
+    ],
+    "trung": [
+     "Cá thu một nắng chiên",
+     "Bánh canh cá thu"
+    ],
+    "nam": [
+     "Cá thu chiên nước mắm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "trung_cut",
+   "ten": "Trứng cút",
+   "ten_ngan": "Trứng cút",
+   "nhom": "thit",
+   "gia": 3500,
+   "don_vi": "chục",
+   "anh": "",
+   "wiki": [
+    "en:Quail eggs",
+    "en:Quail egg"
+   ],
+   "nhom_chat": [
+    "dam",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 154,
+    "dam": 13.6,
+    "beo": 11.1,
+    "bot": 1.2,
+    "xo": 0,
+    "canxi": 62,
+    "sat": 3.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "nam": [
+     "Trứng cút kho thịt",
+     "Trứng cút lộn xào me"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "ghe",
+   "ten": "Ghẹ biển",
+   "ten_ngan": "Ghẹ biển",
+   "nhom": "thit",
+   "gia": 320000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Portunus pelagicus"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 70,
+    "dam": 15,
+    "beo": 0.9,
+    "bot": 0.5,
+    "xo": 0,
+    "canxi": 140,
+    "sat": 1.5,
+    "vitc": 0
+   },
+   "mua": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mon_vung": {
+    "bac": [
+     "Canh ghẹ"
+    ],
+    "trung": [
+     "Ghẹ hấp bia"
+    ],
+    "nam": [
+     "Ghẹ rang me"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "oc_buou",
+   "ten": "Ốc bươu / Ốc đồng",
+   "ten_ngan": "Ốc bươu / Ốc đồng",
+   "nhom": "thit",
+   "gia": 60000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Pila (gastropod)",
+    "en:Apple snail"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 84,
+    "dam": 11.1,
+    "beo": 0.7,
+    "bot": 8.3,
+    "xo": 0,
+    "canxi": 1310,
+    "sat": 19.8,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Bún ốc"
+    ],
+    "trung": [
+     "Ốc luộc lá sả"
+    ],
+    "nam": [
+     "Ốc bươu nhồi thịt hấp gừng"
+    ],
+    "ag": [
+     "Ốc bươu nướng tiêu xanh"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "cha_lua",
+   "ten": "Chả lụa (Giò lụa)",
+   "ten_ngan": "Chả lụa",
+   "nhom": "thit",
+   "gia": 180000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Giò lụa"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": {
+    "kcal": 136,
+    "dam": 21.5,
+    "beo": 5.5,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 7,
+    "sat": 1,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "lap_xuong",
+   "ten": "Lạp xưởng",
+   "ten_ngan": "Lạp xưởng",
+   "nhom": "thit",
+   "gia": 220000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Lap cheong",
+    "en:Chinese sausage"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 585,
+    "dam": 20.8,
+    "beo": 55,
+    "bot": 1.7,
+    "xo": 0,
+    "canxi": 10,
+    "sat": 1.8,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "kho_qua",
+   "ten": "Khổ qua (Mướp đắng)",
+   "ten_ngan": "Khổ qua",
+   "nhom": "rau",
+   "gia": 30000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Momordica charantia"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 16,
+    "dam": 0.9,
+    "beo": 0,
+    "bot": 3,
+    "xo": 1.1,
+    "canxi": 18,
+    "sat": 0.6,
+    "vitc": 40
+   },
+   "mua": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mon_vung": {
+    "bac": [
+     "Mướp đắng xào trứng"
+    ],
+    "nam": [
+     "Canh khổ qua nhồi thịt (Tết)",
+     "Khổ qua xào trứng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "su_su",
+   "ten": "Su su",
+   "ten_ngan": "Su su",
+   "nhom": "rau",
+   "gia": 20000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Chayote"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 18,
+    "dam": 0.8,
+    "beo": 0,
+    "bot": 3.7,
+    "xo": 1,
+    "canxi": 17,
+    "sat": 0.4,
+    "vitc": 7
+   },
+   "mua": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "cai_thao",
+   "ten": "Cải thảo",
+   "ten_ngan": "Cải thảo",
+   "nhom": "rau",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Napa cabbage"
+   ],
+   "nhom_chat": [
+    "vit",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 16,
+    "dam": 1.2,
+    "beo": 0.2,
+    "bot": 3.2,
+    "xo": 1.2,
+    "canxi": 77,
+    "sat": 0.3,
+    "vitc": 27
+   },
+   "mua": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "cu_cai",
+   "ten": "Củ cải trắng",
+   "ten_ngan": "Củ cải trắng",
+   "nhom": "rau",
+   "gia": 20000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Daikon"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 21,
+    "dam": 1.5,
+    "beo": 0,
+    "bot": 3.7,
+    "xo": 1.5,
+    "canxi": 40,
+    "sat": 1.1,
+    "vitc": 30
+   },
+   "mua": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "muop",
+   "ten": "Mướp hương",
+   "ten_ngan": "Mướp hương",
+   "nhom": "rau",
+   "gia": 20000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Luffa aegyptiaca",
+    "en:Luffa"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 16,
+    "dam": 0.9,
+    "beo": 0,
+    "bot": 3,
+    "xo": 0.5,
+    "canxi": 28,
+    "sat": 0.8,
+    "vitc": 8
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mon_vung": {
+    "bac": [
+     "Canh mướp nấu tôm"
+    ],
+    "nam": [
+     "Mướp xào tôm",
+     "Canh mướp mồng tơi"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "bau",
+   "ten": "Bầu",
+   "ten_ngan": "Bầu",
+   "nhom": "rau",
+   "gia": 15000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Calabash"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 14,
+    "dam": 0.6,
+    "beo": 0,
+    "bot": 2.9,
+    "xo": 1,
+    "canxi": 21,
+    "sat": 0.2,
+    "vitc": 12
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mon_vung": {
+    "bac": [
+     "Canh bầu nấu tôm"
+    ],
+    "nam": [
+     "Bầu luộc",
+     "Canh bầu thịt bằm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "bong_bi",
+   "ten": "Bông bí (Hoa bí)",
+   "ten_ngan": "Bông bí",
+   "nhom": "rau",
+   "gia": 40000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Squash blossom"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 15,
+    "dam": 1,
+    "beo": 0.1,
+    "bot": 3.3,
+    "xo": 1,
+    "canxi": 39,
+    "sat": 0.7,
+    "vitc": 28
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mon_vung": {
+    "nam": [
+     "Bông bí xào tỏi"
+    ],
+    "ag": [
+     "Bông bí nhồi thịt chiên"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "rau_lang",
+   "ten": "Rau lang",
+   "ten_ngan": "Rau lang",
+   "nhom": "rau",
+   "gia": 15000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Sweet potato"
+   ],
+   "nhom_chat": [
+    "vit",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 22,
+    "dam": 2.6,
+    "beo": 0,
+    "bot": 2.8,
+    "xo": 1.4,
+    "canxi": 48,
+    "sat": 2.7,
+    "vitc": 11
+   },
+   "mua": [],
+   "mon_vung": {
+    "trung": [
+     "Rau lang luộc chấm mắm ruốc"
+    ],
+    "nam": [
+     "Rau lang xào tỏi"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "mang_tuoi",
+   "ten": "Măng tươi",
+   "ten_ngan": "Măng tươi",
+   "nhom": "rau",
+   "gia": 35000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Bamboo shoot"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 14,
+    "dam": 1.7,
+    "beo": 0,
+    "bot": 1.4,
+    "xo": 4.1,
+    "canxi": 22,
+    "sat": 1.1,
+    "vitc": 1
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "mon_vung": {
+    "bac": [
+     "Măng xào thịt bò"
+    ],
+    "trung": [
+     "Canh măng"
+    ],
+    "nam": [
+     "Vịt nấu măng"
+    ],
+    "ag": [
+     "Măng luộc chấm mắm cá linh"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "nam_kim",
+   "ten": "Nấm kim châm",
+   "ten_ngan": "Nấm kim châm",
+   "nhom": "rau",
+   "gia": 60000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Enokitake"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 37,
+    "dam": 2.7,
+    "beo": 0.3,
+    "bot": 7.8,
+    "xo": 2.7,
+    "canxi": 0,
+    "sat": 1.1,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "ngo_sen",
+   "ten": "Ngó sen / Củ sen",
+   "ten_ngan": "Ngó sen / Củ sen",
+   "nhom": "rau",
+   "gia": 80000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Lotus root",
+    "en:Nelumbo nucifera"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 74,
+    "dam": 2.6,
+    "beo": 0.1,
+    "bot": 17.2,
+    "xo": 4.9,
+    "canxi": 45,
+    "sat": 1.2,
+    "vitc": 44
+   },
+   "mua": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "mon_vung": {
+    "bac": [
+     "Nộm ngó sen"
+    ],
+    "trung": [
+     "Canh củ sen hầm xương (Huế)"
+    ],
+    "nam": [
+     "Gỏi ngó sen tôm thịt"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "thanh_long",
+   "ten": "Thanh long",
+   "ten_ngan": "Thanh long",
+   "nhom": "rau",
+   "gia": 30000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Pitaya"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 60,
+    "dam": 1.2,
+    "beo": 0,
+    "bot": 13,
+    "xo": 3,
+    "canxi": 8,
+    "sat": 0.7,
+    "vitc": 3
+   },
+   "mua": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "nhan",
+   "ten": "Nhãn",
+   "ten_ngan": "Nhãn",
+   "nhom": "rau",
+   "gia": 40000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Longan"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 48,
+    "dam": 0.9,
+    "beo": 0.1,
+    "bot": 11,
+    "xo": 1.1,
+    "canxi": 21,
+    "sat": 0.4,
+    "vitc": 58
+   },
+   "mua": [
+    6,
+    7,
+    8
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "chom_chom",
+   "ten": "Chôm chôm",
+   "ten_ngan": "Chôm chôm",
+   "nhom": "rau",
+   "gia": 35000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Rambutan"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 68,
+    "dam": 0.8,
+    "beo": 0.2,
+    "bot": 16.4,
+    "xo": 0.9,
+    "canxi": 22,
+    "sat": 0.4,
+    "vitc": 40
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "buoi",
+   "ten": "Bưởi da xanh",
+   "ten_ngan": "Bưởi da xanh",
+   "nhom": "rau",
+   "gia": 45000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Pomelo"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 30,
+    "dam": 0.2,
+    "beo": 0,
+    "bot": 7.3,
+    "xo": 0.7,
+    "canxi": 23,
+    "sat": 0.5,
+    "vitc": 95
+   },
+   "mua": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "mang_cau",
+   "ten": "Mãng cầu (Na)",
+   "ten_ngan": "Mãng cầu",
+   "nhom": "rau",
+   "gia": 60000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Sugar-apple",
+    "en:Annona squamosa"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 64,
+    "dam": 1.6,
+    "beo": 0,
+    "bot": 14.5,
+    "xo": 3,
+    "canxi": 15,
+    "sat": 0.3,
+    "vitc": 36
+   },
+   "mua": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "mang_cut",
+   "ten": "Măng cụt",
+   "ten_ngan": "Măng cụt",
+   "nhom": "rau",
+   "gia": 70000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Purple mangosteen"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 73,
+    "dam": 0.4,
+    "beo": 0.6,
+    "bot": 17.9,
+    "xo": 1.8,
+    "canxi": 12,
+    "sat": 0.3,
+    "vitc": 3
+   },
+   "mua": [
+    5,
+    6,
+    7
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "vu_sua",
+   "ten": "Vú sữa Lò Rèn",
+   "ten_ngan": "Vú sữa Lò Rèn",
+   "nhom": "rau",
+   "gia": 50000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Chrysophyllum cainito"
+   ],
+   "nhom_chat": [
+    "vit",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 60,
+    "dam": 1,
+    "beo": 0.5,
+    "bot": 14.7,
+    "xo": 3.5,
+    "canxi": 15,
+    "sat": 0.4,
+    "vitc": 6
+   },
+   "mua": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "dua_tuoi",
+   "ten": "Dừa tươi",
+   "ten_ngan": "Dừa tươi",
+   "nhom": "rau",
+   "gia": 15000,
+   "don_vi": "trái",
+   "anh": "",
+   "wiki": [
+    "en:Coconut water",
+    "en:Coconut"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 19,
+    "dam": 0.7,
+    "beo": 0.2,
+    "bot": 3.7,
+    "xo": 1.1,
+    "canxi": 24,
+    "sat": 0.3,
+    "vitc": 2
+   },
+   "mua": [],
+   "mon_vung": {
+    "nam": [
+     "Thịt kho nước dừa",
+     "Rau câu dừa"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "nho",
+   "ten": "Nho",
+   "ten_ngan": "Nho",
+   "nhom": "rau",
+   "gia": 90000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Grape"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 69,
+    "dam": 0.7,
+    "beo": 0.2,
+    "bot": 18,
+    "xo": 0.9,
+    "canxi": 10,
+    "sat": 0.4,
+    "vitc": 3
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "tao",
+   "ten": "Táo / Lê",
+   "ten_ngan": "Táo / Lê",
+   "nhom": "rau",
+   "gia": 60000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Apple"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 52,
+    "dam": 0.3,
+    "beo": 0.2,
+    "bot": 13.8,
+    "xo": 2.4,
+    "canxi": 6,
+    "sat": 0.1,
+    "vitc": 5
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "st25",
+   "ten": "Gạo ngon ST25 / Gạo quê",
+   "ten_ngan": "Gạo ngon ST25 / Gạo quê",
+   "nhom": "gao",
+   "gia": 35000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Rice-Small.png",
+   "wiki": [
+    "en:White rice",
+    "en:Rice"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 344,
+    "dam": 7.9,
+    "beo": 1,
+    "bot": 75.9,
+    "xo": 0.4,
+    "canxi": 30,
+    "sat": 1.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Cơm trắng"
+    ],
+    "trung": [
+     "Cơm trắng"
+    ],
+    "nam": [
+     "Cơm trắng",
+     "Cơm chiên"
+    ],
+    "ag": [
+     "Cơm tấm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "gao_lut",
+   "ten": "Gạo lứt dinh dưỡng",
+   "ten_ngan": "Gạo lứt dinh dưỡng",
+   "nhom": "gao",
+   "gia": 38000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Brown%20Rice-Small.png",
+   "wiki": [
+    "en:Brown rice"
+   ],
+   "nhom_chat": [
+    "tb",
+    "vit"
+   ],
+   "dd": {
+    "kcal": 345,
+    "dam": 7.5,
+    "beo": 2.5,
+    "bot": 73,
+    "xo": 3.5,
+    "canxi": 23,
+    "sat": 1.5,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "nep",
+   "ten": "Nếp (Nấu xôi/Chè)",
+   "ten_ngan": "Nếp",
+   "nhom": "gao",
+   "gia": 32000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Glutinous rice"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 346,
+    "dam": 8.6,
+    "beo": 1.5,
+    "bot": 74.9,
+    "xo": 0.6,
+    "canxi": 32,
+    "sat": 1.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Xôi gấc",
+     "Bánh chưng"
+    ],
+    "trung": [
+     "Xôi đậu"
+    ],
+    "nam": [
+     "Xôi đậu xanh",
+     "Bánh tét"
+    ],
+    "ag": [
+     "Bánh tét lá cẩm"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "khoai_lang",
+   "ten": "Khoai lang",
+   "ten_ngan": "Khoai lang",
+   "nhom": "gao",
+   "gia": 28000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Sweet%20Potatoes-Small.png",
+   "wiki": [
+    "en:Sweet potato"
+   ],
+   "nhom_chat": [
+    "tb",
+    "vit"
+   ],
+   "dd": {
+    "kcal": 119,
+    "dam": 0.8,
+    "beo": 0.2,
+    "bot": 28.5,
+    "xo": 1.3,
+    "canxi": 34,
+    "sat": 1,
+    "vitc": 23
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Khoai lang luộc"
+    ],
+    "nam": [
+     "Chè khoai lang",
+     "Khoai lang nướng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "khoai_tay",
+   "ten": "Khoai tây",
+   "ten_ngan": "Khoai tây",
+   "nhom": "gao",
+   "gia": 32000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Potatoes-Small.png",
+   "wiki": [
+    "en:Potato"
+   ],
+   "nhom_chat": [
+    "tb",
+    "vit"
+   ],
+   "dd": {
+    "kcal": 92,
+    "dam": 2,
+    "beo": 0.1,
+    "bot": 21,
+    "xo": 1,
+    "canxi": 10,
+    "sat": 1.2,
+    "vitc": 10
+   },
+   "mua": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bap",
+   "ten": "Bắp (Ngô) nếp",
+   "ten_ngan": "Bắp nếp",
+   "nhom": "gao",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "https://img.icons8.com/color/144/corn.png",
+   "wiki": [
+    "en:Maize"
+   ],
+   "nhom_chat": [
+    "tb",
+    "vit"
+   ],
+   "dd": {
+    "kcal": 196,
+    "dam": 4.1,
+    "beo": 2.3,
+    "bot": 39.6,
+    "xo": 1.2,
+    "canxi": 20,
+    "sat": 1.5,
+    "vitc": 9
+   },
+   "mua": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "mon_vung": {
+    "bac": [
+     "Ngô luộc",
+     "Xôi ngô"
+    ],
+    "nam": [
+     "Chè bắp",
+     "Bắp xào tép mỡ hành"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "dau_xanh",
+   "ten": "Đậu xanh / Đậu đen",
+   "ten_ngan": "Đậu xanh / Đậu đen",
+   "nhom": "gao",
+   "gia": 55000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Peas-Small.png",
+   "wiki": [
+    "en:Mung bean"
+   ],
+   "nhom_chat": [
+    "dam",
+    "tb",
+    "sat"
+   ],
+   "dd": {
+    "kcal": 328,
+    "dam": 23.4,
+    "beo": 2.4,
+    "bot": 53.1,
+    "xo": 4.7,
+    "canxi": 64,
+    "sat": 4.8,
+    "vitc": 4
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Chè đỗ xanh",
+     "Bánh đậu xanh"
+    ],
+    "nam": [
+     "Xôi đậu xanh",
+     "Chè đậu xanh"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "dau_phong",
+   "ten": "Đậu phộng rang (Trộn gỏi)",
+   "ten_ngan": "Đậu phộng rang",
+   "nhom": "gao",
+   "gia": 75000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Peanuts-Small.png",
+   "wiki": [
+    "en:Peanut"
+   ],
+   "nhom_chat": [
+    "dam",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 573,
+    "dam": 27.5,
+    "beo": 44.5,
+    "bot": 15.5,
+    "xo": 2.5,
+    "canxi": 68,
+    "sat": 2.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "nam": [
+     "Muối đậu phộng",
+     "Gỏi rắc đậu phộng"
+    ],
+    "ag": [
+     "Xôi đậu phộng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "me_vung",
+   "ten": "Mè (Vừng) rang",
+   "ten_ngan": "Mè rang",
+   "nhom": "gao",
+   "gia": 110000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Sesame%20Seed-Small.png",
+   "wiki": [
+    "en:Sesame"
+   ],
+   "nhom_chat": [
+    "ca",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 568,
+    "dam": 20.1,
+    "beo": 46.4,
+    "bot": 17.6,
+    "xo": 3.5,
+    "canxi": 1200,
+    "sat": 10,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bun_tuoi",
+   "ten": "Bún tươi / Phở tươi",
+   "ten_ngan": "Bún tươi / Phở tươi",
+   "nhom": "gao",
+   "gia": 22000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Rice%20Stick%20Noodles-Small.png",
+   "wiki": [
+    "en:Rice vermicelli"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 110,
+    "dam": 1.7,
+    "beo": 0,
+    "bot": 25.7,
+    "xo": 0.5,
+    "canxi": 12,
+    "sat": 0.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "bac": [
+     "Bún chả",
+     "Bún riêu"
+    ],
+    "trung": [
+     "Bún bò Huế"
+    ],
+    "nam": [
+     "Bún mắm"
+    ],
+    "ag": [
+     "Bún cá Châu Đốc",
+     "Bún nước lèo"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "hu_tieu",
+   "ten": "Hủ tiếu khô / Bánh canh",
+   "ten_ngan": "Hủ tiếu khô / Bánh canh",
+   "nhom": "gao",
+   "gia": 50000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Rice noodles"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 360,
+    "dam": 6.5,
+    "beo": 0.4,
+    "bot": 82,
+    "xo": 0.4,
+    "canxi": 15,
+    "sat": 0.8,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "nam": [
+     "Hủ tiếu Nam Vang",
+     "Hủ tiếu xào"
+    ],
+    "ag": [
+     "Bánh canh Vĩnh Trường"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "banh_mi",
+   "ten": "Bánh mì ổ",
+   "ten_ngan": "Bánh mì ổ",
+   "nhom": "gao",
+   "gia": 5000,
+   "don_vi": "ổ",
+   "anh": "https://www.themealdb.com/images/ingredients/Bread-Small.png",
+   "wiki": [
+    "en:Baguette"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 249,
+    "dam": 7.9,
+    "beo": 0.8,
+    "bot": 52.6,
+    "xo": 0.2,
+    "canxi": 28,
+    "sat": 2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "banh_trang",
+   "ten": "Bánh tráng cuốn",
+   "ten_ngan": "Bánh tráng cuốn",
+   "nhom": "gao",
+   "gia": 18000,
+   "don_vi": "xấp",
+   "anh": "",
+   "wiki": [
+    "en:Rice paper"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 333,
+    "dam": 4,
+    "beo": 0.2,
+    "bot": 78.9,
+    "xo": 0.5,
+    "canxi": 20,
+    "sat": 0.3,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "trung": [
+     "Bánh tráng cuốn thịt heo"
+    ],
+    "nam": [
+     "Gỏi cuốn",
+     "Bánh tráng trộn"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "gao_tam",
+   "ten": "Gạo tấm (Cơm tấm)",
+   "ten_ngan": "Gạo tấm",
+   "nhom": "gao",
+   "gia": 22000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Broken rice"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 344,
+    "dam": 7.9,
+    "beo": 1,
+    "bot": 75.9,
+    "xo": 0.4,
+    "canxi": 30,
+    "sat": 1.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "banh_pho",
+   "ten": "Bánh phở tươi",
+   "ten_ngan": "Bánh phở tươi",
+   "nhom": "gao",
+   "gia": 25000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Pho",
+    "en:Rice noodles"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 141,
+    "dam": 3.2,
+    "beo": 0,
+    "bot": 32.1,
+    "xo": 0.3,
+    "canxi": 16,
+    "sat": 0.3,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bun_kho",
+   "ten": "Bún khô / Bánh hỏi",
+   "ten_ngan": "Bún khô / Bánh hỏi",
+   "nhom": "gao",
+   "gia": 35000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Rice vermicelli"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 350,
+    "dam": 6,
+    "beo": 0.5,
+    "bot": 80,
+    "xo": 0.6,
+    "canxi": 15,
+    "sat": 0.5,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "mi_goi",
+   "ten": "Mì gói / Mì trứng",
+   "ten_ngan": "Mì gói / Mì trứng",
+   "nhom": "gao",
+   "gia": 4500,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Instant noodle"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 435,
+    "dam": 9.9,
+    "beo": 18,
+    "bot": 59,
+    "xo": 0.5,
+    "canxi": 22,
+    "sat": 1.5,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "mien",
+   "ten": "Miến dong",
+   "ten_ngan": "Miến dong",
+   "nhom": "gao",
+   "gia": 70000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Cellophane noodles"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 332,
+    "dam": 0.6,
+    "beo": 0.1,
+    "bot": 82.2,
+    "xo": 1.5,
+    "canxi": 40,
+    "sat": 1,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "nui",
+   "ten": "Nui (Mì ống)",
+   "ten_ngan": "Nui",
+   "nhom": "gao",
+   "gia": 40000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Macaroni"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 371,
+    "dam": 13,
+    "beo": 1.5,
+    "bot": 75,
+    "xo": 3.2,
+    "canxi": 21,
+    "sat": 1.3,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "khoai_mi",
+   "ten": "Khoai mì (Sắn)",
+   "ten_ngan": "Khoai mì",
+   "nhom": "gao",
+   "gia": 18000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Cassava"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 152,
+    "dam": 1.1,
+    "beo": 0.2,
+    "bot": 36.4,
+    "xo": 1.5,
+    "canxi": 25,
+    "sat": 1.2,
+    "vitc": 34
+   },
+   "mua": [],
+   "mon_vung": {
+    "trung": [
+     "Bánh tráng khoai mì"
+    ],
+    "nam": [
+     "Khoai mì hấp nước cốt dừa",
+     "Bánh khoai mì nướng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "khoai_mon",
+   "ten": "Khoai môn",
+   "ten_ngan": "Khoai môn",
+   "nhom": "gao",
+   "gia": 35000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Taro"
+   ],
+   "nhom_chat": [
+    "tb",
+    "vit"
+   ],
+   "dd": {
+    "kcal": 109,
+    "dam": 1.5,
+    "beo": 0.2,
+    "bot": 25.6,
+    "xo": 1.2,
+    "canxi": 44,
+    "sat": 0.8,
+    "vitc": 4
+   },
+   "mua": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "mon_vung": {
+    "nam": [
+     "Canh khoai môn nấu tôm",
+     "Chè khoai môn"
+    ],
+    "ag": [
+     "Khoai môn chiên"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "bot_mi",
+   "ten": "Bột mì",
+   "ten_ngan": "Bột mì",
+   "nhom": "gao",
+   "gia": 22000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Flour"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 346,
+    "dam": 10.3,
+    "beo": 1.1,
+    "bot": 73.6,
+    "xo": 0.3,
+    "canxi": 22,
+    "sat": 1.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "yen_mach",
+   "ten": "Yến mạch",
+   "ten_ngan": "Yến mạch",
+   "nhom": "gao",
+   "gia": 80000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Oat"
+   ],
+   "nhom_chat": [
+    "tb",
+    "vit"
+   ],
+   "dd": {
+    "kcal": 389,
+    "dam": 16.9,
+    "beo": 6.9,
+    "bot": 66.3,
+    "xo": 10.6,
+    "canxi": 54,
+    "sat": 4.7,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "banh_tet",
+   "ten": "Bánh tét / Bánh chưng",
+   "ten_ngan": "Bánh tét / Bánh chưng",
+   "nhom": "gao",
+   "gia": 60000,
+   "don_vi": "đòn",
+   "anh": "",
+   "wiki": [
+    "en:Bánh tét"
+   ],
+   "nhom_chat": [
+    "tb",
+    "dam"
+   ],
+   "dd": {
+    "kcal": 181,
+    "dam": 4.3,
+    "beo": 3.6,
+    "bot": 33,
+    "xo": 0.8,
+    "canxi": 20,
+    "sat": 0.9,
+    "vitc": 0
+   },
+   "mua": [
+    1,
+    2
+   ],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "banh_bo",
+   "ten": "Bánh bò / Bánh da lợn",
+   "ten_ngan": "Bánh bò / Bánh da lợn",
+   "nhom": "gao",
+   "gia": 5000,
+   "don_vi": "cái",
+   "anh": "",
+   "wiki": [
+    "en:Bánh bò"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 223,
+    "dam": 3,
+    "beo": 0.5,
+    "bot": 51,
+    "xo": 0.3,
+    "canxi": 20,
+    "sat": 0.5,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "banh_flan",
+   "ten": "Bánh flan làm sẵn",
+   "ten_ngan": "Bánh flan làm sẵn",
+   "nhom": "gao",
+   "gia": 8000,
+   "don_vi": "hũ",
+   "anh": "",
+   "wiki": [
+    "en:Crème caramel"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 140,
+    "dam": 4,
+    "beo": 4,
+    "bot": 22,
+    "xo": 0,
+    "canxi": 100,
+    "sat": 0.4,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "banh_quy",
+   "ten": "Bánh quy / Bánh bông lan",
+   "ten_ngan": "Bánh quy / Bánh bông lan",
+   "nhom": "gao",
+   "gia": 35000,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Sponge cake",
+    "en:Biscuit"
+   ],
+   "nhom_chat": [
+    "tb",
+    "beo"
+   ],
+   "dd": {
+    "kcal": 450,
+    "dam": 7,
+    "beo": 18,
+    "bot": 65,
+    "xo": 1.2,
+    "canxi": 30,
+    "sat": 1.5,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "sa",
+   "ten": "Sả cây",
+   "ten_ngan": "Sả cây",
+   "nhom": "giavi",
+   "gia": 5000,
+   "don_vi": "bó",
+   "anh": "",
+   "wiki": [
+    "en:Cymbopogon citratus",
+    "en:Cymbopogon"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 99,
+    "dam": 1.8,
+    "beo": 0.5,
+    "bot": 25.3,
+    "xo": 3,
+    "canxi": 65,
+    "sat": 8,
+    "vitc": 2
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "nghe",
+   "ten": "Nghệ tươi",
+   "ten_ngan": "Nghệ tươi",
+   "nhom": "giavi",
+   "gia": 40000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Turmeric"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 22,
+    "dam": 0.3,
+    "beo": 0.3,
+    "bot": 4.4,
+    "xo": 2,
+    "canxi": 15,
+    "sat": 1,
+    "vitc": 3
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "hanh_tim",
+   "ten": "Hành tím",
+   "ten_ngan": "Hành tím",
+   "nhom": "giavi",
+   "gia": 70000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Shallot"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 60,
+    "dam": 1.3,
+    "beo": 0,
+    "bot": 13.5,
+    "xo": 0.8,
+    "canxi": 32,
+    "sat": 0.8,
+    "vitc": 3
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "ot",
+   "ten": "Ớt tươi",
+   "ten_ngan": "Ớt tươi",
+   "nhom": "giavi",
+   "gia": 80000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Capsicum frutescens",
+    "en:Chili pepper"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 37,
+    "dam": 1.3,
+    "beo": 0,
+    "bot": 8.4,
+    "xo": 1.4,
+    "canxi": 24,
+    "sat": 1.1,
+    "vitc": 144
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "chanh",
+   "ten": "Chanh không hạt",
+   "ten_ngan": "Chanh không hạt",
+   "nhom": "giavi",
+   "gia": 30000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Persian lime",
+    "en:Lime (fruit)"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 23,
+    "dam": 0.9,
+    "beo": 0,
+    "bot": 4.8,
+    "xo": 1.3,
+    "canxi": 40,
+    "sat": 0.6,
+    "vitc": 77
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "la_chanh",
+   "ten": "Lá chanh / Lá é / Rau răm",
+   "ten_ngan": "Lá chanh / Lá é / Rau răm",
+   "nhom": "giavi",
+   "gia": 5000,
+   "don_vi": "bó",
+   "anh": "",
+   "wiki": [
+    "en:Persicaria odorata"
+   ],
+   "nhom_chat": [],
+   "dd": null,
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "nuoc_tuong",
+   "ten": "Nước tương (Xì dầu)",
+   "ten_ngan": "Nước tương",
+   "nhom": "giavi",
+   "gia": 18000,
+   "don_vi": "chai",
+   "anh": "",
+   "wiki": [
+    "en:Soy sauce"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 28,
+    "dam": 7,
+    "beo": 0,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 15,
+    "sat": 0.8,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "mam_tom",
+   "ten": "Mắm tôm / Mắm ruốc",
+   "ten_ngan": "Mắm tôm / Mắm ruốc",
+   "nhom": "giavi",
+   "gia": 30000,
+   "don_vi": "hũ",
+   "anh": "",
+   "wiki": [
+    "en:Shrimp paste"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": {
+    "kcal": 73,
+    "dam": 14.8,
+    "beo": 1.5,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 910,
+    "sat": 3,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "ngu_vi",
+   "ten": "Ngũ vị hương",
+   "ten_ngan": "Ngũ vị hương",
+   "nhom": "giavi",
+   "gia": 8000,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Five-spice powder"
+   ],
+   "nhom_chat": [],
+   "dd": null,
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "ca_ri",
+   "ten": "Bột cà ri",
+   "ten_ngan": "Bột cà ri",
+   "nhom": "giavi",
+   "gia": 12000,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Curry powder"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 325,
+    "dam": 14,
+    "beo": 14,
+    "bot": 58,
+    "xo": 33,
+    "canxi": 478,
+    "sat": 19,
+    "vitc": 11
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "hat_dieu",
+   "ten": "Hạt điều màu (Dầu điều)",
+   "ten_ngan": "Hạt điều màu",
+   "nhom": "giavi",
+   "gia": 15000,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Annatto"
+   ],
+   "nhom_chat": [],
+   "dd": null,
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bot_nang",
+   "ten": "Bột năng / Bột chiên giòn",
+   "ten_ngan": "Bột năng / Bột chiên giòn",
+   "nhom": "giavi",
+   "gia": 15000,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Tapioca"
+   ],
+   "nhom_chat": [
+    "tb"
+   ],
+   "dd": {
+    "kcal": 354,
+    "dam": 0.2,
+    "beo": 0,
+    "bot": 88,
+    "xo": 0.1,
+    "canxi": 10,
+    "sat": 0.5,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bot_rau_cau",
+   "ten": "Bột rau câu (Thạch)",
+   "ten_ngan": "Bột rau câu",
+   "nhom": "giavi",
+   "gia": 12000,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Agar"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 306,
+    "dam": 6.2,
+    "beo": 0.3,
+    "bot": 80.9,
+    "xo": 7.7,
+    "canxi": 625,
+    "sat": 21.4,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "nuoc_mau",
+   "ten": "Nước màu dừa (Kho cá/thịt)",
+   "ten_ngan": "Nước màu dừa",
+   "nhom": "giavi",
+   "gia": 22000,
+   "don_vi": "chai",
+   "anh": "",
+   "wiki": [
+    "en:Caramel color",
+    "en:Caramel"
+   ],
+   "nhom_chat": [],
+   "dd": null,
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "me_chua",
+   "ten": "Vắt me (Nấu canh chua)",
+   "ten_ngan": "Vắt me",
+   "nhom": "giavi",
+   "gia": 20000,
+   "don_vi": "vắt",
+   "anh": "https://www.themealdb.com/images/ingredients/Tamarind%20Paste-Small.png",
+   "wiki": [
+    "en:Tamarind"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 239,
+    "dam": 2.8,
+    "beo": 0.6,
+    "bot": 62.5,
+    "xo": 5.1,
+    "canxi": 74,
+    "sat": 2.8,
+    "vitc": 3.5
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "mam_ca",
+   "ten": "Mắm cá linh / Mắm Châu Đốc",
+   "ten_ngan": "Mắm cá linh / Mắm Châu Đốc",
+   "nhom": "giavi",
+   "gia": 150000,
+   "don_vi": "kg",
+   "anh": "",
+   "wiki": [
+    "en:Fermented fish"
+   ],
+   "nhom_chat": [
+    "dam",
+    "ca"
+   ],
+   "dd": null,
+   "mua": [],
+   "mon_vung": {
+    "ag": [
+     "Lẩu mắm Châu Đốc",
+     "Bún nước lèo",
+     "Mắm chưng"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "thot_not",
+   "ten": "Đường thốt nốt An Giang",
+   "ten_ngan": "Đường thốt nốt An Giang",
+   "nhom": "giavi",
+   "gia": 70000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Muscovado%20Sugar-Small.png",
+   "wiki": [
+    "en:Palm sugar"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 380,
+    "dam": 0.3,
+    "beo": 0.1,
+    "bot": 95,
+    "xo": 0,
+    "canxi": 80,
+    "sat": 1.0,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {
+    "ag": [
+     "Cá linh kho thốt nốt",
+     "Bánh bò thốt nốt",
+     "Chè thốt nốt"
+    ]
+   },
+   "kiem_chung": false
+  },
+  {
+   "id": "nuoc_cot",
+   "ten": "Nước cốt dừa",
+   "ten_ngan": "Nước cốt dừa",
+   "nhom": "giavi",
+   "gia": 22000,
+   "don_vi": "hộp",
+   "anh": "https://www.themealdb.com/images/ingredients/Coconut%20Milk-Small.png",
+   "wiki": [
+    "en:Coconut milk"
+   ],
+   "nhom_chat": [
+    "beo"
+   ],
+   "dd": {
+    "kcal": 230,
+    "dam": 2.3,
+    "beo": 24,
+    "bot": 5.5,
+    "xo": 2.2,
+    "canxi": 16,
+    "sat": 1.6,
+    "vitc": 3
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "bot_ngot",
+   "ten": "Bột ngọt",
+   "ten_ngan": "Bột ngọt",
+   "nhom": "giavi",
+   "gia": 38000,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Monosodium glutamate"
+   ],
+   "nhom_chat": [],
+   "dd": null,
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "dau_an",
+   "ten": "Dầu ăn thực vật",
+   "ten_ngan": "Dầu ăn thực vật",
+   "nhom": "giavi",
+   "gia": 55000,
+   "don_vi": "chai",
+   "anh": "",
+   "wiki": [
+    "en:Vegetable oil"
+   ],
+   "nhom_chat": [
+    "beo"
+   ],
+   "dd": {
+    "kcal": 897,
+    "dam": 0,
+    "beo": 99.7,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 0,
+    "sat": 0,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "nuoc_mam",
+   "ten": "Nước mắm truyền thống",
+   "ten_ngan": "Nước mắm truyền thống",
+   "nhom": "giavi",
+   "gia": 45000,
+   "don_vi": "chai",
+   "anh": "",
+   "wiki": [
+    "en:Fish sauce"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 35,
+    "dam": 7.1,
+    "beo": 0,
+    "bot": 1.7,
+    "xo": 0,
+    "canxi": 43,
+    "sat": 0.8,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "dau_hao",
+   "ten": "Dầu hào",
+   "ten_ngan": "Dầu hào",
+   "nhom": "giavi",
+   "gia": 28000,
+   "don_vi": "chai",
+   "anh": "",
+   "wiki": [
+    "en:Oyster sauce"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 51,
+    "dam": 1.4,
+    "beo": 0.3,
+    "bot": 10.9,
+    "xo": 0.3,
+    "canxi": 32,
+    "sat": 0.2,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "muoi",
+   "ten": "Muối i-ốt / Hạt nêm",
+   "ten_ngan": "Muối i-ốt / Hạt nêm",
+   "nhom": "giavi",
+   "gia": 15000,
+   "don_vi": "gói",
+   "anh": "",
+   "wiki": [
+    "en:Salt"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 0,
+    "dam": 0,
+    "beo": 0,
+    "bot": 0,
+    "xo": 0,
+    "canxi": 24,
+    "sat": 0.3,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "duong",
+   "ten": "Đường cát trắng",
+   "ten_ngan": "Đường cát trắng",
+   "nhom": "giavi",
+   "gia": 28000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Sugar-Small.png",
+   "wiki": [
+    "en:Sugar"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 397,
+    "dam": 0,
+    "beo": 0,
+    "bot": 99.3,
+    "xo": 0,
+    "canxi": 0,
+    "sat": 0,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "giam",
+   "ten": "Giấm gạo (Trộn gỏi/nộm)",
+   "ten_ngan": "Giấm gạo",
+   "nhom": "giavi",
+   "gia": 15000,
+   "don_vi": "chai",
+   "anh": "",
+   "wiki": [
+    "en:Vinegar"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 18,
+    "dam": 0,
+    "beo": 0,
+    "bot": 0.9,
+    "xo": 0,
+    "canxi": 6,
+    "sat": 0,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "toi",
+   "ten": "Tỏi",
+   "ten_ngan": "Tỏi",
+   "nhom": "giavi",
+   "gia": 60000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Garlic-Small.png",
+   "wiki": [
+    "en:Garlic"
+   ],
+   "nhom_chat": [
+    "vit"
+   ],
+   "dd": {
+    "kcal": 121,
+    "dam": 6,
+    "beo": 0.5,
+    "bot": 23,
+    "xo": 1.2,
+    "canxi": 24,
+    "sat": 1.5,
+    "vitc": 31
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "gung_nghe",
+   "ten": "Gừng tươi",
+   "ten_ngan": "Gừng tươi",
+   "nhom": "giavi",
+   "gia": 45000,
+   "don_vi": "kg",
+   "anh": "https://www.themealdb.com/images/ingredients/Ginger-Small.png",
+   "wiki": [
+    "en:Ginger"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 25,
+    "dam": 0.4,
+    "beo": 0,
+    "bot": 5.3,
+    "xo": 1.6,
+    "canxi": 60,
+    "sat": 3,
+    "vitc": 5
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "tieu",
+   "ten": "Tiêu đen xay",
+   "ten_ngan": "Tiêu đen xay",
+   "nhom": "giavi",
+   "gia": 30000,
+   "don_vi": "hũ",
+   "anh": "https://www.themealdb.com/images/ingredients/Black%20Pepper-Small.png",
+   "wiki": [
+    "en:Black pepper"
+   ],
+   "nhom_chat": [],
+   "dd": {
+    "kcal": 251,
+    "dam": 10.4,
+    "beo": 3.3,
+    "bot": 64,
+    "xo": 25.3,
+    "canxi": 443,
+    "sat": 9.7,
+    "vitc": 0
+   },
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "tuong_hot",
+   "ten": "Tương hột (Kho/Chưng)",
+   "ten_ngan": "Tương hột",
+   "nhom": "giavi",
+   "gia": 18000,
+   "don_vi": "hũ",
+   "anh": "",
+   "wiki": [
+    "en:Yellow soybean paste",
+    "en:Soybean paste"
+   ],
+   "nhom_chat": [
+    "dam"
+   ],
+   "dd": null,
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  },
+  {
+   "id": "sa_te",
+   "ten": "Sa tế cay",
+   "ten_ngan": "Sa tế cay",
+   "nhom": "giavi",
+   "gia": 15000,
+   "don_vi": "hũ",
+   "anh": "https://www.themealdb.com/images/ingredients/Chilli%20Powder-Small.png",
+   "wiki": [
+    "en:Chili oil"
+   ],
+   "nhom_chat": [],
+   "dd": null,
+   "mua": [],
+   "mon_vung": {},
+   "kiem_chung": false
+  }
+ ]
+}

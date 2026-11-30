@@ -1,0 +1,2 @@
+Đặt 3 tệp mô hình Teachable Machine vào thư mục này: model.json, metadata.json, weights.bin
+(Export Model -> Tensorflow.js -> Download). Web tự nhận mô hình khi mở trang.

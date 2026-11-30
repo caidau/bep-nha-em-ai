@@ -1,0 +1,961 @@
+{
+ "mon_an": [
+  {
+   "id": "canh_chua",
+   "ten": "Canh chua cá",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "ca_loc",
+     "ca_ro",
+     "ca_keo",
+     "ca_hu",
+     "ca_linh",
+     "ca_dh",
+     "ca_nuc",
+     "ca_ngu",
+     "ca_basa",
+     "ca_thu"
+    ],
+    [
+     "me_chua"
+    ],
+    [
+     "ca_chua"
+    ],
+    [
+     "bac_ha",
+     "khom",
+     "gia_do",
+     "bong_dien"
+    ],
+    [
+     "rau_thom"
+    ]
+   ]
+  },
+  {
+   "id": "canh_dien_dien",
+   "ten": "Canh chua bông điên điển",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "bong_dien"
+    ],
+    [
+     "ca_loc",
+     "ca_ro",
+     "ca_keo",
+     "ca_hu",
+     "ca_linh",
+     "ca_dh",
+     "ca_nuc",
+     "ca_ngu",
+     "ca_basa",
+     "ca_thu",
+     "tom_su"
+    ],
+    [
+     "me_chua"
+    ],
+    [
+     "ca_chua"
+    ]
+   ]
+  },
+  {
+   "id": "canh_cua",
+   "ten": "Canh cua rau đay / mồng tơi",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "cua_dong"
+    ],
+    [
+     "mong_toi"
+    ],
+    [
+     "bi_do",
+     "muop"
+    ]
+   ]
+  },
+  {
+   "id": "canh_bi",
+   "ten": "Canh bí đỏ / bầu nấu thịt bằm",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "bi_do"
+    ],
+    [
+     "thit_xay",
+     "tom_su"
+    ],
+    [
+     "hanh_la"
+    ]
+   ]
+  },
+  {
+   "id": "canh_rau",
+   "ten": "Canh rau ngót / rau dền nấu tôm",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "rau_den"
+    ],
+    [
+     "tom_su",
+     "thit_xay"
+    ]
+   ]
+  },
+  {
+   "id": "canh_cai",
+   "ten": "Canh cải nấu thịt bằm",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "cai_ngot"
+    ],
+    [
+     "thit_xay",
+     "tom_su"
+    ]
+   ]
+  },
+  {
+   "id": "ca_kho_to",
+   "ten": "Cá kho tộ",
+   "nhom": "Món kho",
+   "cach_nau": "kho_it_nuoc",
+   "nguyen_lieu": [
+    [
+     "ca_loc",
+     "ca_ro",
+     "ca_keo",
+     "ca_hu",
+     "ca_linh",
+     "ca_dh",
+     "ca_nuc",
+     "ca_ngu",
+     "ca_basa",
+     "ca_thu"
+    ],
+    [
+     "nuoc_mau"
+    ],
+    [
+     "tieu"
+    ]
+   ]
+  },
+  {
+   "id": "ca_linh_kho",
+   "ten": "Cá linh kho mía / kho thốt nốt",
+   "nhom": "Món kho",
+   "cach_nau": "kho_it_nuoc",
+   "nguyen_lieu": [
+    [
+     "ca_linh"
+    ],
+    [
+     "thot_not",
+     "duong"
+    ],
+    [
+     "nuoc_mau"
+    ]
+   ]
+  },
+  {
+   "id": "thit_kho_trung",
+   "ten": "Thịt kho trứng (kho nước dừa)",
+   "nhom": "Món kho",
+   "cach_nau": "kho_nuoc",
+   "nguyen_lieu": [
+    [
+     "ba_roi",
+     "thit_dui",
+     "suon_non"
+    ],
+    [
+     "trung_ga"
+    ],
+    [
+     "nuoc_cot",
+     "nuoc_mau"
+    ]
+   ]
+  },
+  {
+   "id": "kho_quet",
+   "ten": "Kho quẹt / cá kho lạt chấm rau",
+   "nhom": "Món kho",
+   "cach_nau": "kho_nuoc",
+   "nguyen_lieu": [
+    [
+     "ca_loc",
+     "ca_ro",
+     "ca_keo",
+     "ca_hu",
+     "ca_linh",
+     "ca_dh",
+     "ca_nuc",
+     "ca_ngu",
+     "ca_basa",
+     "ca_thu",
+     "ba_roi",
+     "tom_su"
+    ],
+    [
+     "dau_bap",
+     "bap_cai",
+     "rau_muong",
+     "dua_leo"
+    ]
+   ]
+  },
+  {
+   "id": "dau_hu_kho",
+   "ten": "Đậu hũ kho / kho tương hột",
+   "nhom": "Món kho",
+   "cach_nau": "kho_it_nuoc",
+   "nguyen_lieu": [
+    [
+     "dau_hu"
+    ],
+    [
+     "tuong_hot",
+     "nuoc_mam"
+    ]
+   ]
+  },
+  {
+   "id": "ca_chien",
+   "ten": "Cá chiên (giòn / sốt cà)",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "ran",
+   "nguyen_lieu": [
+    [
+     "ca_loc",
+     "ca_ro",
+     "ca_keo",
+     "ca_hu",
+     "ca_linh",
+     "ca_dh",
+     "ca_nuc",
+     "ca_ngu",
+     "ca_basa",
+     "ca_thu"
+    ],
+    [
+     "dau_an"
+    ],
+    [
+     "ca_chua",
+     "toi"
+    ]
+   ]
+  },
+  {
+   "id": "trung_chien",
+   "ten": "Trứng chiên hành",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "ran",
+   "nguyen_lieu": [
+    [
+     "trung_ga"
+    ],
+    [
+     "dau_an"
+    ],
+    [
+     "hanh_la"
+    ]
+   ]
+  },
+  {
+   "id": "dau_hu_chien",
+   "ten": "Đậu hũ chiên sốt cà",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "ran",
+   "nguyen_lieu": [
+    [
+     "dau_hu"
+    ],
+    [
+     "dau_an"
+    ],
+    [
+     "ca_chua"
+    ]
+   ]
+  },
+  {
+   "id": "ech_xao",
+   "ten": "Ếch đồng xào lăn",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "xao",
+   "nguyen_lieu": [
+    [
+     "ech_dong"
+    ],
+    [
+     "dau_an"
+    ],
+    [
+     "gung_nghe",
+     "nuoc_cot"
+    ]
+   ]
+  },
+  {
+   "id": "rau_xao",
+   "ten": "Rau muống / rau cải xào tỏi",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "xao",
+   "nguyen_lieu": [
+    [
+     "rau_muong",
+     "cai_ngot",
+     "bap_cai",
+     "bong_cai",
+     "dau_que"
+    ],
+    [
+     "toi"
+    ],
+    [
+     "dau_an"
+    ]
+   ]
+  },
+  {
+   "id": "bo_xao",
+   "ten": "Bò xào bông cải / đậu que",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "xao",
+   "nguyen_lieu": [
+    [
+     "thit_bo"
+    ],
+    [
+     "bong_cai",
+     "dau_que",
+     "hanh_tay"
+    ],
+    [
+     "dau_an"
+    ]
+   ]
+  },
+  {
+   "id": "muc_xao",
+   "ten": "Mực xào hành tây",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "xao",
+   "nguyen_lieu": [
+    [
+     "muc"
+    ],
+    [
+     "hanh_tay"
+    ],
+    [
+     "dau_an"
+    ]
+   ]
+  },
+  {
+   "id": "tep_rang",
+   "ten": "Tép rang (rang mặn / rang khế)",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "rang",
+   "nguyen_lieu": [
+    [
+     "tom_su"
+    ],
+    [
+     "nuoc_mam",
+     "muoi"
+    ]
+   ]
+  },
+  {
+   "id": "rau_luoc",
+   "ten": "Rau củ luộc",
+   "nhom": "Luộc – Hấp – Nướng",
+   "cach_nau": "luoc",
+   "nguyen_lieu": [
+    [
+     "rau_muong",
+     "bap_cai",
+     "dau_bap",
+     "dau_que",
+     "bong_cai",
+     "ca_rot",
+     "bi_do"
+    ]
+   ]
+  },
+  {
+   "id": "thit_luoc",
+   "ten": "Thịt heo luộc",
+   "nhom": "Luộc – Hấp – Nướng",
+   "cach_nau": "luoc",
+   "nguyen_lieu": [
+    [
+     "ba_roi",
+     "thit_dui"
+    ]
+   ]
+  },
+  {
+   "id": "ga_luoc",
+   "ten": "Gà luộc lá chanh",
+   "nhom": "Luộc – Hấp – Nướng",
+   "cach_nau": "luoc",
+   "nguyen_lieu": [
+    [
+     "ga_ta",
+     "uc_ga"
+    ]
+   ]
+  },
+  {
+   "id": "trung_hap",
+   "ten": "Trứng hấp thịt bằm",
+   "nhom": "Luộc – Hấp – Nướng",
+   "cach_nau": "hap",
+   "nguyen_lieu": [
+    [
+     "trung_ga"
+    ],
+    [
+     "thit_xay"
+    ]
+   ]
+  },
+  {
+   "id": "ca_hap",
+   "ten": "Cá hấp gừng / hấp bầu",
+   "nhom": "Luộc – Hấp – Nướng",
+   "cach_nau": "hap",
+   "nguyen_lieu": [
+    [
+     "ca_loc",
+     "ca_ro",
+     "ca_keo",
+     "ca_hu",
+     "ca_linh",
+     "ca_dh",
+     "ca_nuc",
+     "ca_ngu",
+     "ca_basa",
+     "ca_thu"
+    ],
+    [
+     "gung_nghe"
+    ]
+   ]
+  },
+  {
+   "id": "ca_nuong",
+   "ten": "Cá lóc nướng trui",
+   "nhom": "Luộc – Hấp – Nướng",
+   "cach_nau": "nuong",
+   "nguyen_lieu": [
+    [
+     "ca_loc"
+    ],
+    [
+     "rau_thom",
+     "xa_lach"
+    ]
+   ]
+  },
+  {
+   "id": "suon_nuong",
+   "ten": "Sườn nướng sả",
+   "nhom": "Luộc – Hấp – Nướng",
+   "cach_nau": "nuong",
+   "nguyen_lieu": [
+    [
+     "suon_non"
+    ],
+    [
+     "gung_nghe"
+    ]
+   ]
+  },
+  {
+   "id": "com",
+   "ten": "Cơm trắng",
+   "nhom": "Cơm – Bún – Mì – Khoai",
+   "cach_nau": "nau_com",
+   "nguyen_lieu": [
+    [
+     "st25",
+     "gao_lut",
+     "gao_tam"
+    ]
+   ]
+  },
+  {
+   "id": "xoi",
+   "ten": "Xôi đậu xanh / xôi bắp",
+   "nhom": "Cơm – Bún – Mì – Khoai",
+   "cach_nau": "hap",
+   "nguyen_lieu": [
+    [
+     "nep"
+    ],
+    [
+     "dau_xanh",
+     "bap",
+     "dau_phong"
+    ]
+   ]
+  },
+  {
+   "id": "bun_nuoc",
+   "ten": "Bún / phở nước (bún riêu, phở bò, phở gà)",
+   "nhom": "Cơm – Bún – Mì – Khoai",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "bun_tuoi",
+     "banh_pho",
+     "bun_kho"
+    ],
+    [
+     "cua_dong",
+     "thit_bo",
+     "ga_ta",
+     "uc_ga"
+    ],
+    [
+     "ca_chua",
+     "gia_do",
+     "rau_thom",
+     "hanh_la"
+    ]
+   ]
+  },
+  {
+   "id": "mien_ga",
+   "ten": "Miến gà / Miến lươn",
+   "nhom": "Cơm – Bún – Mì – Khoai",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "mien"
+    ],
+    [
+     "ga_ta",
+     "uc_ga",
+     "luon_dong"
+    ],
+    [
+     "hanh_la"
+    ]
+   ]
+  },
+  {
+   "id": "mi_xao",
+   "ten": "Mì / nui xào thịt bò rau củ",
+   "nhom": "Cơm – Bún – Mì – Khoai",
+   "cach_nau": "xao",
+   "nguyen_lieu": [
+    [
+     "mi_goi",
+     "nui",
+     "mien"
+    ],
+    [
+     "thit_bo",
+     "tom_su",
+     "trung_ga",
+     "muc"
+    ],
+    [
+     "cai_ngot",
+     "ca_rot",
+     "bong_cai",
+     "cai_thao"
+    ],
+    [
+     "dau_an"
+    ]
+   ]
+  },
+  {
+   "id": "khoai_luoc",
+   "ten": "Khoai lang / khoai mì / bắp luộc",
+   "nhom": "Cơm – Bún – Mì – Khoai",
+   "cach_nau": "luoc",
+   "nguyen_lieu": [
+    [
+     "khoai_lang",
+     "khoai_mi",
+     "bap",
+     "khoai_mon"
+    ]
+   ]
+  },
+  {
+   "id": "canh_khoai_mon",
+   "ten": "Canh khoai môn nấu tôm",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "khoai_mon"
+    ],
+    [
+     "tom_su",
+     "thit_xay"
+    ],
+    [
+     "rau_thom"
+    ]
+   ]
+  },
+  {
+   "id": "canh_kho_qua",
+   "ten": "Canh khổ qua nhồi thịt",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "kho_qua"
+    ],
+    [
+     "thit_xay"
+    ],
+    [
+     "hanh_la"
+    ]
+   ]
+  },
+  {
+   "id": "canh_muop",
+   "ten": "Canh mướp / bầu nấu tôm",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "muop",
+     "bau",
+     "su_su"
+    ],
+    [
+     "tom_su",
+     "thit_xay"
+    ]
+   ]
+  },
+  {
+   "id": "ga_ri",
+   "ten": "Cà ri gà khoai",
+   "nhom": "Canh",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "ga_ta",
+     "uc_ga"
+    ],
+    [
+     "khoai_lang",
+     "khoai_tay"
+    ],
+    [
+     "ca_ri",
+     "nuoc_cot",
+     "sa"
+    ]
+   ]
+  },
+  {
+   "id": "ga_kho_gung",
+   "ten": "Gà kho gừng / kho sả ớt",
+   "nhom": "Món kho",
+   "cach_nau": "kho_it_nuoc",
+   "nguyen_lieu": [
+    [
+     "ga_ta",
+     "uc_ga"
+    ],
+    [
+     "gung_nghe",
+     "sa"
+    ],
+    [
+     "ot",
+     "nuoc_mau"
+    ]
+   ]
+  },
+  {
+   "id": "ca_kho_nghe",
+   "ten": "Cá kho nghệ / kho sả",
+   "nhom": "Món kho",
+   "cach_nau": "kho_it_nuoc",
+   "nguyen_lieu": [
+    [
+     "ca_loc",
+     "ca_ro",
+     "ca_keo",
+     "ca_hu",
+     "ca_linh",
+     "ca_dh",
+     "ca_nuc",
+     "ca_ngu",
+     "ca_basa",
+     "ca_thu"
+    ],
+    [
+     "nghe",
+     "sa"
+    ],
+    [
+     "hanh_tim"
+    ]
+   ]
+  },
+  {
+   "id": "trung_cut_kho",
+   "ten": "Trứng cút / thịt kho tiêu",
+   "nhom": "Món kho",
+   "cach_nau": "kho_it_nuoc",
+   "nguyen_lieu": [
+    [
+     "trung_cut",
+     "ba_roi"
+    ],
+    [
+     "tieu"
+    ],
+    [
+     "hanh_tim"
+    ]
+   ]
+  },
+  {
+   "id": "bo_xao_sa",
+   "ten": "Bò / mực xào sả ớt",
+   "nhom": "Chiên – Xào",
+   "cach_nau": "xao",
+   "nguyen_lieu": [
+    [
+     "thit_bo",
+     "muc",
+     "ech_dong"
+    ],
+    [
+     "sa"
+    ],
+    [
+     "ot"
+    ],
+    [
+     "dau_an"
+    ]
+   ]
+  },
+  {
+   "id": "trai_cay",
+   "ten": "Đĩa trái cây tráng miệng",
+   "nhom": "Tráng miệng",
+   "cach_nau": "trang_mieng",
+   "nguyen_lieu": [
+    [
+     "chuoi",
+     "cam",
+     "xoai",
+     "oi",
+     "du_du",
+     "dua_hau",
+     "khom",
+     "thanh_long",
+     "nhan",
+     "chom_chom",
+     "buoi",
+     "mang_cau",
+     "mang_cut",
+     "vu_sua",
+     "dua_tuoi",
+     "nho",
+     "tao"
+    ]
+   ]
+  },
+  {
+   "id": "sua_chua_tc",
+   "ten": "Sữa chua trái cây",
+   "nhom": "Tráng miệng",
+   "cach_nau": "trang_mieng",
+   "nguyen_lieu": [
+    [
+     "sua_chua"
+    ],
+    [
+     "chuoi",
+     "cam",
+     "xoai",
+     "oi",
+     "du_du",
+     "dua_hau",
+     "khom",
+     "thanh_long",
+     "nhan",
+     "chom_chom",
+     "buoi",
+     "mang_cau",
+     "mang_cut",
+     "vu_sua",
+     "dua_tuoi",
+     "nho",
+     "tao"
+    ]
+   ]
+  },
+  {
+   "id": "banh_trang_mieng",
+   "ten": "Bánh tráng miệng (bánh bò, bánh flan, bánh quy)",
+   "nhom": "Tráng miệng",
+   "cach_nau": "trang_mieng",
+   "nguyen_lieu": [
+    [
+     "banh_bo",
+     "banh_flan",
+     "banh_quy"
+    ]
+   ]
+  },
+  {
+   "id": "che",
+   "ten": "Chè đậu xanh / chè chuối / chè khoai môn",
+   "nhom": "Tráng miệng",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "dau_xanh",
+     "chuoi",
+     "khoai_mon",
+     "bap"
+    ],
+    [
+     "duong",
+     "thot_not"
+    ],
+    [
+     "nuoc_cot"
+    ]
+   ]
+  },
+  {
+   "id": "rau_cau",
+   "ten": "Rau câu dừa",
+   "nhom": "Tráng miệng",
+   "cach_nau": "nau",
+   "nguyen_lieu": [
+    [
+     "bot_rau_cau"
+    ],
+    [
+     "nuoc_cot",
+     "dua_tuoi"
+    ],
+    [
+     "duong"
+    ]
+   ]
+  },
+  {
+   "id": "flan_tu_lam",
+   "ten": "Bánh flan tự làm",
+   "nhom": "Tráng miệng",
+   "cach_nau": "hap",
+   "nguyen_lieu": [
+    [
+     "trung_ga"
+    ],
+    [
+     "sua_tuoi"
+    ],
+    [
+     "duong"
+    ]
+   ]
+  },
+  {
+   "id": "goi_sung",
+   "ten": "Gỏi bông súng tôm thịt",
+   "nhom": "Gỏi – Trộn",
+   "cach_nau": "tron_nom",
+   "nguyen_lieu": [
+    [
+     "bong_sung"
+    ],
+    [
+     "tom_su",
+     "ba_roi"
+    ],
+    [
+     "dau_phong"
+    ],
+    [
+     "giam",
+     "toi"
+    ]
+   ]
+  },
+  {
+   "id": "goi_du_du",
+   "ten": "Gỏi đu đủ / xoài",
+   "nhom": "Gỏi – Trộn",
+   "cach_nau": "tron_nom",
+   "nguyen_lieu": [
+    [
+     "du_du",
+     "xoai"
+    ],
+    [
+     "tom_su",
+     "kho_ca"
+    ],
+    [
+     "dau_phong"
+    ]
+   ]
+  },
+  {
+   "id": "rau_tron",
+   "ten": "Xà lách trộn dầu giấm",
+   "nhom": "Gỏi – Trộn",
+   "cach_nau": "tron_dau_giam",
+   "nguyen_lieu": [
+    [
+     "xa_lach"
+    ],
+    [
+     "ca_chua",
+     "dua_leo",
+     "hanh_tay"
+    ],
+    [
+     "giam"
+    ]
+   ]
+  }
+ ]
+}

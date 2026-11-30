@@ -712,7 +712,7 @@ function camOff() {
 }
 // Thu nhỏ ảnh (tối đa 1024 px) để gửi nhanh qua mạng 4G
 function toJpeg(source, w, h) {
-  var max = 1024, k = Math.min(1, max / Math.max(w, h));
+  var max = 800, k = Math.min(1, max / Math.max(w, h));   // 800 px đủ để AI nhận diện, gửi nhanh qua 4G
   var c = document.createElement('canvas'); c.width = Math.round(w * k); c.height = Math.round(h * k);
   c.getContext('2d').drawImage(source, 0, 0, c.width, c.height);
   return c.toDataURL('image/jpeg', 0.82);
@@ -751,11 +751,13 @@ function recognize(dataUrl) {
     return;
   }
   var cam = document.getElementById('cam'); cam.classList.add('scanning');
-  setStatus('<span class="spinner-border spinner-border-sm text-success"></span> AI đang nhận diện thực phẩm...');
+  var t0 = Date.now(), tick = function() { setStatus('<span class="spinner-border spinner-border-sm text-success"></span> AI đang nhận diện thực phẩm... <b>' + Math.round((Date.now() - t0) / 1000) + ' giây</b>' + (Date.now() - t0 > 20000 ? '<br><small>Mạng chậm – em chờ thêm chút nhé</small>' : '')); };
+  tick(); var timer = setInterval(tick, 1000);
+  var done = function() { clearInterval(timer); cam.classList.remove('scanning'); };
   api({ action: 'scan', image: dataUrl.split(',')[1], mime: 'image/jpeg', vung: REGION_NAME[region()],
         danh_sach: FOOD_LIST.map(function(f) { return { id: f.id, ten: shortName(f) }; }) })
     .then(function(res) {
-      cam.classList.remove('scanning');
+      done();
       if (!res.ok) { setStatus('<span class="text-danger">' + esc(res.error) + '</span>'); return; }
       var k = res.ket_qua || {};
       if (k.la_thuc_pham === false) { setStatus('<span class="text-danger">🤔 ' + esc(k.mo_ta || 'Ảnh này không giống thực phẩm, em chụp lại nhé.') + '</span>'); return; }
@@ -763,7 +765,7 @@ function recognize(dataUrl) {
       showFood(FOODS[k.id] ? k.id : null, { ai: k, model: res.model, photo: dataUrl });
       if (window.LM && LM.ready) localBadge(dataUrl);
     })
-    .catch(function() { cam.classList.remove('scanning'); setStatus('<span class="text-danger">Mất kết nối mạng, em thử lại nhé.</span>'); });
+    .catch(function() { done(); setStatus('<span class="text-danger">Mất kết nối mạng, em thử lại nhé.</span>'); });
 }
 
 /* =====================================================================
